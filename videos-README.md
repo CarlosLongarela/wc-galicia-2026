@@ -1,0 +1,42 @@
+# Página de vídeos (WordPress.tv) con reels
+
+Los 19 vídeos de WordPress.tv de la WordCamp Galicia 2026, en el orden del programa.
+Toda la funcionalidad son bloques nativos más el CSS de `public-css-gal-2026.css`
+(sección «Página de vídeos»): no hace falta ningún plugin ni JavaScript.
+
+## Montar la página
+
+1. Crea la página «Vídeos» en gallego (`/2026/videos/`) y otra en castellano (`/2026/es/videos/`).
+2. En el editor, abre el **Editor de código** (⋮ → Editor de código), pega el contenido
+   de `videos-blocks-gl.txt` o de `videos-blocks-es.txt` y vuelve al editor visual.
+3. El CSS llega con Remote CSS al publicar los cambios de este repositorio.
+
+Cada charla es un grupo `wcgal-video` con: fecha, hora, sala e idioma; el título enlazado a
+su sesión del programa; los ponentes; el vídeo de WordPress.tv, y un bloque de reels vacío.
+Ese bloque no se ve en la web hasta que tenga al menos un reel.
+
+## Añadir reels a una charla
+
+1. En la Vista de lista, despliega la charla → «Reels de la charla» y selecciona el grupo
+   interior `wcgal-reels-list`.
+2. Añade dentro un bloque **Insertar** (Embed) con la URL del reel: VideoPress
+   (`https://videopress.com/v/…`), WordPress.tv o YouTube Shorts. También sirve un bloque
+   **Vídeo** con un archivo subido a la mediateca.
+3. Opcional: escribe el pie del bloque; lo que pongas en **negrita** sale como título del reel.
+
+Hasta 4 reels caben en una fila en escritorio (3 en tableta y 2 en móvil). A partir de ahí,
+el siguiente asoma por el borde y la fila se desplaza en horizontal.
+
+Los reels se muestran en vertical 9:16. Si son 3:4, añade la clase `wcgal-reels--3x4` al
+grupo `wcgal-reels-list` (Avanzado → Clases CSS adicionales).
+
+Marcado de un reel de VideoPress, para pegarlo en el Editor de código dentro de
+`<div class="wp-block-group wcgal-reels-list">…</div>`:
+
+```html
+<!-- wp:embed {"url":"https://videopress.com/v/XXXXXXXX","type":"video","providerNameSlug":"videopress","responsive":true,"className":"wp-embed-aspect-9-16 wp-has-aspect-ratio"} -->
+<figure class="wp-block-embed is-type-video is-provider-videopress wp-block-embed-videopress wp-embed-aspect-9-16 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
+https://videopress.com/v/XXXXXXXX
+</div><figcaption class="wp-element-caption"><strong>Título del reel</strong> Ponente</figcaption></figure>
+<!-- /wp:embed -->
+```

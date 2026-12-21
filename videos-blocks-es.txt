@@ -1,0 +1,583 @@
+<!-- wp:group {"align":"wide","className":"wcgal-videos","layout":{"type":"constrained","contentSize":"860px"}} -->
+<div class="wp-block-group alignwide wcgal-videos"><!-- wp:paragraph {"className":"wcgal-videos-intro"} -->
+<p class="wcgal-videos-intro">Todas las charlas de la WordCamp Galicia 2026 grabadas por WordPress.tv, en el orden del programa.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"className":"wcgal-videos-day"} -->
+<h2 class="wp-block-heading wcgal-videos-day">Sábado 17 de octubre</h2>
+<!-- /wp:heading -->
+
+<!-- wp:group {"className":"wcgal-video","layout":{"type":"default"}} -->
+<div class="wp-block-group wcgal-video"><!-- wp:paragraph {"className":"wcgal-video-meta"} -->
+<p class="wcgal-video-meta">Sábado 17 · 9:30</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3,"className":"wcgal-video-title","anchor":"apertura-wordcamp-galicia-2026"} -->
+<h3 class="wp-block-heading wcgal-video-title" id="apertura-wordcamp-galicia-2026"><a href="https://galicia.wordcamp.org/2026/session/bienvenida-a-la-wordcamp/">Apertura de la WordCamp Galicia 2026</a></h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"className":"wcgal-video-speakers"} -->
+<p class="wcgal-video-speakers">Con Carla Pumutxa, Carlos Longarela y Mónica Saavedra</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:embed {"url":"https://wordpress.tv/2026/10/19/apertura-wordcamp-galicia-2026/","type":"video","providerNameSlug":"wordpress-tv","responsive":true,"className":"wp-embed-aspect-16-9 wp-has-aspect-ratio"} -->
+<figure class="wp-block-embed is-type-video is-provider-wordpress-tv wp-block-embed-wordpress-tv wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
+https://wordpress.tv/2026/10/19/apertura-wordcamp-galicia-2026/
+</div></figure>
+<!-- /wp:embed -->
+
+<!-- wp:group {"className":"wcgal-reels","layout":{"type":"default"}} -->
+<div class="wp-block-group wcgal-reels"><!-- wp:paragraph {"className":"wcgal-reels-label"} -->
+<p class="wcgal-reels-label">Reels de la charla</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:group {"className":"wcgal-reels-list","layout":{"type":"default"}} -->
+<div class="wp-block-group wcgal-reels-list"></div>
+<!-- /wp:group --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"wcgal-video","layout":{"type":"default"}} -->
+<div class="wp-block-group wcgal-video"><!-- wp:paragraph {"className":"wcgal-video-meta"} -->
+<p class="wcgal-video-meta">Sábado 17 · 10:00 · Salón de actos · Inglés</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3,"className":"wcgal-video-title","anchor":"the-browser-is-the-agent-running-local-autonomous-ai-in-word"} -->
+<h3 class="wp-block-heading wcgal-video-title" id="the-browser-is-the-agent-running-local-autonomous-ai-in-word"><a href="https://galicia.wordcamp.org/2026/session/the-browser-is-the-agent-running-local-autonomous-ai-in-wordpress/">The Browser is the Agent: Running Local, Autonomous AI in WordPress</a></h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"className":"wcgal-video-speakers"} -->
+<p class="wcgal-video-speakers">Con Ivelina Dimova y Marcel Schmitz</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:embed {"url":"https://wordpress.tv/2026/10/19/the-browser-is-the-agent-running-local-autonomous-ai-in-wordpress/","type":"video","providerNameSlug":"wordpress-tv","responsive":true,"className":"wp-embed-aspect-16-9 wp-has-aspect-ratio"} -->
+<figure class="wp-block-embed is-type-video is-provider-wordpress-tv wp-block-embed-wordpress-tv wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
+https://wordpress.tv/2026/10/19/the-browser-is-the-agent-running-local-autonomous-ai-in-wordpress/
+</div></figure>
+<!-- /wp:embed -->
+
+<!-- wp:group {"className":"wcgal-reels","layout":{"type":"default"}} -->
+<div class="wp-block-group wcgal-reels"><!-- wp:paragraph {"className":"wcgal-reels-label"} -->
+<p class="wcgal-reels-label">Reels de la charla</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:group {"className":"wcgal-reels-list","layout":{"type":"default"}} -->
+<div class="wp-block-group wcgal-reels-list"></div>
+<!-- /wp:group --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"wcgal-video","layout":{"type":"default"}} -->
+<div class="wp-block-group wcgal-video"><!-- wp:paragraph {"className":"wcgal-video-meta"} -->
+<p class="wcgal-video-meta">Sábado 17 · 10:00 · Salón de grados · Español</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3,"className":"wcgal-video-title","anchor":"disenar-mejor-en-wordpress-con-ayuda-de-ia"} -->
+<h3 class="wp-block-heading wcgal-video-title" id="disenar-mejor-en-wordpress-con-ayuda-de-ia"><a href="https://galicia.wordcamp.org/2026/session/disenar-mejor-en-wordpress-con-ayuda-de-ia/">Diseñar mejor en WordPress con ayuda de IA</a></h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"className":"wcgal-video-speakers"} -->
+<p class="wcgal-video-speakers">Con Ana Cirujano</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:embed {"url":"https://wordpress.tv/2026/10/19/disenar-mejor-en-wordpress-con-ayuda-de-ia/","type":"video","providerNameSlug":"wordpress-tv","responsive":true,"className":"wp-embed-aspect-16-9 wp-has-aspect-ratio"} -->
+<figure class="wp-block-embed is-type-video is-provider-wordpress-tv wp-block-embed-wordpress-tv wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
+https://wordpress.tv/2026/10/19/disenar-mejor-en-wordpress-con-ayuda-de-ia/
+</div></figure>
+<!-- /wp:embed -->
+
+<!-- wp:group {"className":"wcgal-reels","layout":{"type":"default"}} -->
+<div class="wp-block-group wcgal-reels"><!-- wp:paragraph {"className":"wcgal-reels-label"} -->
+<p class="wcgal-reels-label">Reels de la charla</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:group {"className":"wcgal-reels-list","layout":{"type":"default"}} -->
+<div class="wp-block-group wcgal-reels-list"></div>
+<!-- /wp:group --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"wcgal-video","layout":{"type":"default"}} -->
+<div class="wp-block-group wcgal-video"><!-- wp:paragraph {"className":"wcgal-video-meta"} -->
+<p class="wcgal-video-meta">Sábado 17 · 10:35 · Salón de actos · Gallego</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3,"className":"wcgal-video-title","anchor":"houston-temos-un-pedido-a-odisea-de-internacionalizar-o-teu"} -->
+<h3 class="wp-block-heading wcgal-video-title" id="houston-temos-un-pedido-a-odisea-de-internacionalizar-o-teu"><a href="https://galicia.wordcamp.org/2026/session/houston-tenemos-un-pedido-la-odisea-de-internalizar-tu-woocommerce/">Houston, tenemos un pedido: La odisea de internacionalizar tu WooCommerce!</a></h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"className":"wcgal-video-speakers"} -->
+<p class="wcgal-video-speakers">Con Rafael Verde Penas</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:embed {"url":"https://wordpress.tv/2026/10/19/houston-temos-un-pedido-a-odisea-de-internacionalizar-o-teu-woocommerce/","type":"video","providerNameSlug":"wordpress-tv","responsive":true,"className":"wp-embed-aspect-16-9 wp-has-aspect-ratio"} -->
+<figure class="wp-block-embed is-type-video is-provider-wordpress-tv wp-block-embed-wordpress-tv wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
+https://wordpress.tv/2026/10/19/houston-temos-un-pedido-a-odisea-de-internacionalizar-o-teu-woocommerce/
+</div></figure>
+<!-- /wp:embed -->
+
+<!-- wp:group {"className":"wcgal-reels","layout":{"type":"default"}} -->
+<div class="wp-block-group wcgal-reels"><!-- wp:paragraph {"className":"wcgal-reels-label"} -->
+<p class="wcgal-reels-label">Reels de la charla</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:group {"className":"wcgal-reels-list","layout":{"type":"default"}} -->
+<div class="wp-block-group wcgal-reels-list"></div>
+<!-- /wp:group --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"wcgal-video","layout":{"type":"default"}} -->
+<div class="wp-block-group wcgal-video"><!-- wp:paragraph {"className":"wcgal-video-meta"} -->
+<p class="wcgal-video-meta">Sábado 17 · 11:10 · Salón de actos · Gallego</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3,"className":"wcgal-video-title","anchor":"que-deberia-conecer-para-comezar-en-wp"} -->
+<h3 class="wp-block-heading wcgal-video-title" id="que-deberia-conecer-para-comezar-en-wp"><a href="https://galicia.wordcamp.org/2026/session/que-deberia-conecer-para-comezar-en-wp/">¿Que debería conocer para comezar en WP?</a></h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"className":"wcgal-video-speakers"} -->
+<p class="wcgal-video-speakers">Con Lorenzo Otero</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:embed {"url":"https://wordpress.tv/2026/10/19/que-deberia-conecer-para-comezar-en-wp/","type":"video","providerNameSlug":"wordpress-tv","responsive":true,"className":"wp-embed-aspect-16-9 wp-has-aspect-ratio"} -->
+<figure class="wp-block-embed is-type-video is-provider-wordpress-tv wp-block-embed-wordpress-tv wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
+https://wordpress.tv/2026/10/19/que-deberia-conecer-para-comezar-en-wp/
+</div></figure>
+<!-- /wp:embed -->
+
+<!-- wp:group {"className":"wcgal-reels","layout":{"type":"default"}} -->
+<div class="wp-block-group wcgal-reels"><!-- wp:paragraph {"className":"wcgal-reels-label"} -->
+<p class="wcgal-reels-label">Reels de la charla</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:group {"className":"wcgal-reels-list","layout":{"type":"default"}} -->
+<div class="wp-block-group wcgal-reels-list"></div>
+<!-- /wp:group --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"wcgal-video","layout":{"type":"default"}} -->
+<div class="wp-block-group wcgal-video"><!-- wp:paragraph {"className":"wcgal-video-meta"} -->
+<p class="wcgal-video-meta">Sábado 17 · 11:10 · Salón de grados · Español</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3,"className":"wcgal-video-title","anchor":"expectativas-vs-realidad-como-con-shein-pero-ahora-hablando"} -->
+<h3 class="wp-block-heading wcgal-video-title" id="expectativas-vs-realidad-como-con-shein-pero-ahora-hablando"><a href="https://galicia.wordcamp.org/2026/session/expectativas-vs-realidad-como-con-shein-pero-ahora-hablando-de-tu-proyecto/">Expectativas vs realidad, como con Shein pero ahora hablando de tu proyecto</a></h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"className":"wcgal-video-speakers"} -->
+<p class="wcgal-video-speakers">Con Yolanda Iglesias Monteagudo</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:embed {"url":"https://wordpress.tv/2026/10/19/expectativas-vs-realidad-como-con-shein-pero-ahora-hablando-de-tu-proyecto/","type":"video","providerNameSlug":"wordpress-tv","responsive":true,"className":"wp-embed-aspect-16-9 wp-has-aspect-ratio"} -->
+<figure class="wp-block-embed is-type-video is-provider-wordpress-tv wp-block-embed-wordpress-tv wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
+https://wordpress.tv/2026/10/19/expectativas-vs-realidad-como-con-shein-pero-ahora-hablando-de-tu-proyecto/
+</div></figure>
+<!-- /wp:embed -->
+
+<!-- wp:group {"className":"wcgal-reels","layout":{"type":"default"}} -->
+<div class="wp-block-group wcgal-reels"><!-- wp:paragraph {"className":"wcgal-reels-label"} -->
+<p class="wcgal-reels-label">Reels de la charla</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:group {"className":"wcgal-reels-list","layout":{"type":"default"}} -->
+<div class="wp-block-group wcgal-reels-list"></div>
+<!-- /wp:group --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"wcgal-video","layout":{"type":"default"}} -->
+<div class="wp-block-group wcgal-video"><!-- wp:paragraph {"className":"wcgal-video-meta"} -->
+<p class="wcgal-video-meta">Sábado 17 · 12:00 · Salón de actos · Gallego</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3,"className":"wcgal-video-title","anchor":"o-rss-esta-de-volta-ponte-ao-dia-cos-feeds-de-wordpress"} -->
+<h3 class="wp-block-heading wcgal-video-title" id="o-rss-esta-de-volta-ponte-ao-dia-cos-feeds-de-wordpress"><a href="https://galicia.wordcamp.org/2026/session/el-rss-esta-de-vuelta-ponte-al-dia-con-los-feeds-de-wordpress/">¡El RSS está de vuelta! Ponte al día con los feeds de WordPress</a></h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"className":"wcgal-video-speakers"} -->
+<p class="wcgal-video-speakers">Con Pilar Mera Rico</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:embed {"url":"https://wordpress.tv/2026/10/19/o-rss-esta-de-volta-ponte-ao-dia-cos-feeds-de-wordpress/","type":"video","providerNameSlug":"wordpress-tv","responsive":true,"className":"wp-embed-aspect-16-9 wp-has-aspect-ratio"} -->
+<figure class="wp-block-embed is-type-video is-provider-wordpress-tv wp-block-embed-wordpress-tv wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
+https://wordpress.tv/2026/10/19/o-rss-esta-de-volta-ponte-ao-dia-cos-feeds-de-wordpress/
+</div></figure>
+<!-- /wp:embed -->
+
+<!-- wp:group {"className":"wcgal-reels","layout":{"type":"default"}} -->
+<div class="wp-block-group wcgal-reels"><!-- wp:paragraph {"className":"wcgal-reels-label"} -->
+<p class="wcgal-reels-label">Reels de la charla</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:group {"className":"wcgal-reels-list","layout":{"type":"default"}} -->
+<div class="wp-block-group wcgal-reels-list"></div>
+<!-- /wp:group --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"wcgal-video","layout":{"type":"default"}} -->
+<div class="wp-block-group wcgal-video"><!-- wp:paragraph {"className":"wcgal-video-meta"} -->
+<p class="wcgal-video-meta">Sábado 17 · 12:00 · Salón de grados · Español</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3,"className":"wcgal-video-title","anchor":"optimizar-el-checkout-de-woocommerce-segun-el-tipo-de-negoci"} -->
+<h3 class="wp-block-heading wcgal-video-title" id="optimizar-el-checkout-de-woocommerce-segun-el-tipo-de-negoci"><a href="https://galicia.wordcamp.org/2026/session/optimizar-el-checkout-de-woocommerce-segun-el-tipo-de-negocio/">Optimizar el checkout de WooCommerce según el tipo de negocio</a></h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"className":"wcgal-video-speakers"} -->
+<p class="wcgal-video-speakers">Con Diego Nieto</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:embed {"url":"https://wordpress.tv/2026/10/19/optimizar-el-checkout-de-woocommerce-segun-el-tipo-de-negocio/","type":"video","providerNameSlug":"wordpress-tv","responsive":true,"className":"wp-embed-aspect-16-9 wp-has-aspect-ratio"} -->
+<figure class="wp-block-embed is-type-video is-provider-wordpress-tv wp-block-embed-wordpress-tv wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
+https://wordpress.tv/2026/10/19/optimizar-el-checkout-de-woocommerce-segun-el-tipo-de-negocio/
+</div></figure>
+<!-- /wp:embed -->
+
+<!-- wp:group {"className":"wcgal-reels","layout":{"type":"default"}} -->
+<div class="wp-block-group wcgal-reels"><!-- wp:paragraph {"className":"wcgal-reels-label"} -->
+<p class="wcgal-reels-label">Reels de la charla</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:group {"className":"wcgal-reels-list","layout":{"type":"default"}} -->
+<div class="wp-block-group wcgal-reels-list"></div>
+<!-- /wp:group --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"wcgal-video","layout":{"type":"default"}} -->
+<div class="wp-block-group wcgal-video"><!-- wp:paragraph {"className":"wcgal-video-meta"} -->
+<p class="wcgal-video-meta">Sábado 17 · 12:35 · Salón de actos · Español</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3,"className":"wcgal-video-title","anchor":"wordpress-para-todos-demostrando-la-importancia-de-la-accesi"} -->
+<h3 class="wp-block-heading wcgal-video-title" id="wordpress-para-todos-demostrando-la-importancia-de-la-accesi"><a href="https://galicia.wordcamp.org/2026/session/wordpress-para-todos-demostrando-la-importancia-de-la-accesibilidad-web/">WordPress para todos: demostrando la importancia de la accesibilidad web</a></h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"className":"wcgal-video-speakers"} -->
+<p class="wcgal-video-speakers">Con Francisco Javier Giménez Conejero</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:embed {"url":"https://wordpress.tv/2026/10/19/wordpress-para-todos-demostrando-la-importancia-de-la-accesibilidad-web/","type":"video","providerNameSlug":"wordpress-tv","responsive":true,"className":"wp-embed-aspect-16-9 wp-has-aspect-ratio"} -->
+<figure class="wp-block-embed is-type-video is-provider-wordpress-tv wp-block-embed-wordpress-tv wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
+https://wordpress.tv/2026/10/19/wordpress-para-todos-demostrando-la-importancia-de-la-accesibilidad-web/
+</div></figure>
+<!-- /wp:embed -->
+
+<!-- wp:group {"className":"wcgal-reels","layout":{"type":"default"}} -->
+<div class="wp-block-group wcgal-reels"><!-- wp:paragraph {"className":"wcgal-reels-label"} -->
+<p class="wcgal-reels-label">Reels de la charla</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:group {"className":"wcgal-reels-list","layout":{"type":"default"}} -->
+<div class="wp-block-group wcgal-reels-list"></div>
+<!-- /wp:group --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"wcgal-video","layout":{"type":"default"}} -->
+<div class="wp-block-group wcgal-video"><!-- wp:paragraph {"className":"wcgal-video-meta"} -->
+<p class="wcgal-video-meta">Sábado 17 · 13:10 · Salón de actos · Gallego</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3,"className":"wcgal-video-title","anchor":"erase-unha-vez-un-proxecto-open-source"} -->
+<h3 class="wp-block-heading wcgal-video-title" id="erase-unha-vez-un-proxecto-open-source"><a href="https://galicia.wordcamp.org/2026/session/erase-unha-vez-un-proxecto-open-source-un-conto-para-aprender-sobre-licenzas-comunidades-e-contribucions/">Érase una vez un proyecto de código abierto</a></h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"className":"wcgal-video-speakers"} -->
+<p class="wcgal-video-speakers">Con Andrea Magán Rey</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:embed {"url":"https://wordpress.tv/2026/10/19/erase-unha-vez-un-proxecto-open-source/","type":"video","providerNameSlug":"wordpress-tv","responsive":true,"className":"wp-embed-aspect-16-9 wp-has-aspect-ratio"} -->
+<figure class="wp-block-embed is-type-video is-provider-wordpress-tv wp-block-embed-wordpress-tv wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
+https://wordpress.tv/2026/10/19/erase-unha-vez-un-proxecto-open-source/
+</div></figure>
+<!-- /wp:embed -->
+
+<!-- wp:group {"className":"wcgal-reels","layout":{"type":"default"}} -->
+<div class="wp-block-group wcgal-reels"><!-- wp:paragraph {"className":"wcgal-reels-label"} -->
+<p class="wcgal-reels-label">Reels de la charla</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:group {"className":"wcgal-reels-list","layout":{"type":"default"}} -->
+<div class="wp-block-group wcgal-reels-list"></div>
+<!-- /wp:group --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"wcgal-video","layout":{"type":"default"}} -->
+<div class="wp-block-group wcgal-video"><!-- wp:paragraph {"className":"wcgal-video-meta"} -->
+<p class="wcgal-video-meta">Sábado 17 · 13:10 · Salón de grados · Español</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3,"className":"wcgal-video-title","anchor":"tu-web-es-multilingue-pero-google-no-lo-entiende-las-claves"} -->
+<h3 class="wp-block-heading wcgal-video-title" id="tu-web-es-multilingue-pero-google-no-lo-entiende-las-claves"><a href="https://galicia.wordcamp.org/2026/session/tu-web-es-multilingue-pero-google-no-lo-entiende-las-claves-de-hreflang-en-wordpress/">¿Tu web es multilingüe pero Google no lo entiende? Las claves de hreflang en WordPress</a></h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"className":"wcgal-video-speakers"} -->
+<p class="wcgal-video-speakers">Con Ryan López</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:embed {"url":"https://wordpress.tv/2026/10/19/tu-web-es-multilingue-pero-google-no-lo-entiende-las-claves-de-hreflang-en-wordpress/","type":"video","providerNameSlug":"wordpress-tv","responsive":true,"className":"wp-embed-aspect-16-9 wp-has-aspect-ratio"} -->
+<figure class="wp-block-embed is-type-video is-provider-wordpress-tv wp-block-embed-wordpress-tv wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
+https://wordpress.tv/2026/10/19/tu-web-es-multilingue-pero-google-no-lo-entiende-las-claves-de-hreflang-en-wordpress/
+</div></figure>
+<!-- /wp:embed -->
+
+<!-- wp:group {"className":"wcgal-reels","layout":{"type":"default"}} -->
+<div class="wp-block-group wcgal-reels"><!-- wp:paragraph {"className":"wcgal-reels-label"} -->
+<p class="wcgal-reels-label">Reels de la charla</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:group {"className":"wcgal-reels-list","layout":{"type":"default"}} -->
+<div class="wp-block-group wcgal-reels-list"></div>
+<!-- /wp:group --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"wcgal-video","layout":{"type":"default"}} -->
+<div class="wp-block-group wcgal-video"><!-- wp:paragraph {"className":"wcgal-video-meta"} -->
+<p class="wcgal-video-meta">Sábado 17 · 15:30 · Salón de actos · Español</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3,"className":"wcgal-video-title","anchor":"el-futuro-de-los-profesionales-con-la-ia"} -->
+<h3 class="wp-block-heading wcgal-video-title" id="el-futuro-de-los-profesionales-con-la-ia"><a href="https://galicia.wordcamp.org/2026/session/el-futuro-de-los-profesionales-con-la-ia/">El futuro de los profesionales con la IA</a></h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"className":"wcgal-video-speakers"} -->
+<p class="wcgal-video-speakers">Con Fernando Puente, Ana Rute Mendes, Nora Ferreirós y José Freitas</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:embed {"url":"https://wordpress.tv/2026/10/19/el-futuro-de-los-profesionales-con-la-ia/","type":"video","providerNameSlug":"wordpress-tv","responsive":true,"className":"wp-embed-aspect-16-9 wp-has-aspect-ratio"} -->
+<figure class="wp-block-embed is-type-video is-provider-wordpress-tv wp-block-embed-wordpress-tv wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
+https://wordpress.tv/2026/10/19/el-futuro-de-los-profesionales-con-la-ia/
+</div></figure>
+<!-- /wp:embed -->
+
+<!-- wp:group {"className":"wcgal-reels","layout":{"type":"default"}} -->
+<div class="wp-block-group wcgal-reels"><!-- wp:paragraph {"className":"wcgal-reels-label"} -->
+<p class="wcgal-reels-label">Reels de la charla</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:group {"className":"wcgal-reels-list","layout":{"type":"default"}} -->
+<div class="wp-block-group wcgal-reels-list"></div>
+<!-- /wp:group --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"wcgal-video","layout":{"type":"default"}} -->
+<div class="wp-block-group wcgal-video"><!-- wp:paragraph {"className":"wcgal-video-meta"} -->
+<p class="wcgal-video-meta">Sábado 17 · 16:30 · Salón de actos · Inglés</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3,"className":"wcgal-video-title","anchor":"coding-the-future-a-developers-guide-to-registering-wordpres"} -->
+<h3 class="wp-block-heading wcgal-video-title" id="coding-the-future-a-developers-guide-to-registering-wordpres"><a href="https://galicia.wordcamp.org/2026/session/coding-the-future-a-developers-guide-to-registering-wordpress-abilities/">Coding the Future: A Developer’s Guide to Registering WordPress Abilities</a></h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"className":"wcgal-video-speakers"} -->
+<p class="wcgal-video-speakers">Con Uros Tasic</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:embed {"url":"https://wordpress.tv/2026/10/19/coding-the-future-a-developers-guide-to-registering-wordpress-abilities/","type":"video","providerNameSlug":"wordpress-tv","responsive":true,"className":"wp-embed-aspect-16-9 wp-has-aspect-ratio"} -->
+<figure class="wp-block-embed is-type-video is-provider-wordpress-tv wp-block-embed-wordpress-tv wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
+https://wordpress.tv/2026/10/19/coding-the-future-a-developers-guide-to-registering-wordpress-abilities/
+</div></figure>
+<!-- /wp:embed -->
+
+<!-- wp:group {"className":"wcgal-reels","layout":{"type":"default"}} -->
+<div class="wp-block-group wcgal-reels"><!-- wp:paragraph {"className":"wcgal-reels-label"} -->
+<p class="wcgal-reels-label">Reels de la charla</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:group {"className":"wcgal-reels-list","layout":{"type":"default"}} -->
+<div class="wp-block-group wcgal-reels-list"></div>
+<!-- /wp:group --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"wcgal-video","layout":{"type":"default"}} -->
+<div class="wp-block-group wcgal-video"><!-- wp:paragraph {"className":"wcgal-video-meta"} -->
+<p class="wcgal-video-meta">Sábado 17 · 16:30 · Salón de grados · Español</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3,"className":"wcgal-video-title","anchor":"los-10-errores-legales-mas-comunes-en-las-webs-hechas-con-wo"} -->
+<h3 class="wp-block-heading wcgal-video-title" id="los-10-errores-legales-mas-comunes-en-las-webs-hechas-con-wo"><a href="https://galicia.wordcamp.org/2026/session/los-10-errores-legales-mas-comunes-en-las-webs-hechas-con-wordpress/">Los 10 errores legales más comunes en las webs hechas con WordPress</a></h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"className":"wcgal-video-speakers"} -->
+<p class="wcgal-video-speakers">Con Víctor Salgado</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:embed {"url":"https://wordpress.tv/2026/10/19/los-10-errores-legales-mas-comunes-en-las-webs-hechas-con-wordpress/","type":"video","providerNameSlug":"wordpress-tv","responsive":true,"className":"wp-embed-aspect-16-9 wp-has-aspect-ratio"} -->
+<figure class="wp-block-embed is-type-video is-provider-wordpress-tv wp-block-embed-wordpress-tv wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
+https://wordpress.tv/2026/10/19/los-10-errores-legales-mas-comunes-en-las-webs-hechas-con-wordpress/
+</div></figure>
+<!-- /wp:embed -->
+
+<!-- wp:group {"className":"wcgal-reels","layout":{"type":"default"}} -->
+<div class="wp-block-group wcgal-reels"><!-- wp:paragraph {"className":"wcgal-reels-label"} -->
+<p class="wcgal-reels-label">Reels de la charla</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:group {"className":"wcgal-reels-list","layout":{"type":"default"}} -->
+<div class="wp-block-group wcgal-reels-list"></div>
+<!-- /wp:group --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"wcgal-video","layout":{"type":"default"}} -->
+<div class="wp-block-group wcgal-video"><!-- wp:paragraph {"className":"wcgal-video-meta"} -->
+<p class="wcgal-video-meta">Sábado 17 · 17:30 · Salón de actos · Español</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3,"className":"wcgal-video-title","anchor":"despliegues-agiles-de-wordpress-con-ia"} -->
+<h3 class="wp-block-heading wcgal-video-title" id="despliegues-agiles-de-wordpress-con-ia"><a href="https://galicia.wordcamp.org/2026/session/despliegues-agiles-de-wordpress-con-ia/">Despliegues ágiles de WordPress con IA</a></h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"className":"wcgal-video-speakers"} -->
+<p class="wcgal-video-speakers">Con Pablo Moratinos</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:embed {"url":"https://wordpress.tv/2026/10/19/despliegues-agiles-de-wordpress-con-ia/","type":"video","providerNameSlug":"wordpress-tv","responsive":true,"className":"wp-embed-aspect-16-9 wp-has-aspect-ratio"} -->
+<figure class="wp-block-embed is-type-video is-provider-wordpress-tv wp-block-embed-wordpress-tv wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
+https://wordpress.tv/2026/10/19/despliegues-agiles-de-wordpress-con-ia/
+</div></figure>
+<!-- /wp:embed -->
+
+<!-- wp:group {"className":"wcgal-reels","layout":{"type":"default"}} -->
+<div class="wp-block-group wcgal-reels"><!-- wp:paragraph {"className":"wcgal-reels-label"} -->
+<p class="wcgal-reels-label">Reels de la charla</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:group {"className":"wcgal-reels-list","layout":{"type":"default"}} -->
+<div class="wp-block-group wcgal-reels-list"></div>
+<!-- /wp:group --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"wcgal-video","layout":{"type":"default"}} -->
+<div class="wp-block-group wcgal-video"><!-- wp:paragraph {"className":"wcgal-video-meta"} -->
+<p class="wcgal-video-meta">Sábado 17 · 17:30 · Salón de grados · Español</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3,"className":"wcgal-video-title","anchor":"el-futuro-de-la-ia-en-wordpress-orquestando-la-interactivity"} -->
+<h3 class="wp-block-heading wcgal-video-title" id="el-futuro-de-la-ia-en-wordpress-orquestando-la-interactivity"><a href="https://galicia.wordcamp.org/2026/session/el-futuro-de-la-ia-en-wordpress-orquestando-la-interactivity-api-block-bindings-y-llms/">El futuro de la IA en WordPress: Orquestando la Interactivity API, Block Bindings y LLMs</a></h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"className":"wcgal-video-speakers"} -->
+<p class="wcgal-video-speakers">Con Imran Sayed</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:embed {"url":"https://wordpress.tv/2026/10/19/el-futuro-de-la-ia-en-wordpress-orquestando-la-interactivity-api-block-bindings-y-llms/","type":"video","providerNameSlug":"wordpress-tv","responsive":true,"className":"wp-embed-aspect-16-9 wp-has-aspect-ratio"} -->
+<figure class="wp-block-embed is-type-video is-provider-wordpress-tv wp-block-embed-wordpress-tv wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
+https://wordpress.tv/2026/10/19/el-futuro-de-la-ia-en-wordpress-orquestando-la-interactivity-api-block-bindings-y-llms/
+</div></figure>
+<!-- /wp:embed -->
+
+<!-- wp:group {"className":"wcgal-reels","layout":{"type":"default"}} -->
+<div class="wp-block-group wcgal-reels"><!-- wp:paragraph {"className":"wcgal-reels-label"} -->
+<p class="wcgal-reels-label">Reels de la charla</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:group {"className":"wcgal-reels-list","layout":{"type":"default"}} -->
+<div class="wp-block-group wcgal-reels-list"></div>
+<!-- /wp:group --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"wcgal-video","layout":{"type":"default"}} -->
+<div class="wp-block-group wcgal-video"><!-- wp:paragraph {"className":"wcgal-video-meta"} -->
+<p class="wcgal-video-meta">Sábado 17 · 18:00 · Español</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3,"className":"wcgal-video-title","anchor":"fomo-jomo-se-nos-esta-yendo-la-olla"} -->
+<h3 class="wp-block-heading wcgal-video-title" id="fomo-jomo-se-nos-esta-yendo-la-olla"><a href="https://galicia.wordcamp.org/2026/session/fomo-jomo-se-nos-esta-yendo-la-olla/">FOMO / JOMO: ¿se nos está yendo la olla?</a></h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"className":"wcgal-video-speakers"} -->
+<p class="wcgal-video-speakers">Con Lidia Marbán y Seu Bermúdez</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:embed {"url":"https://wordpress.tv/2026/10/19/fomo-jomo-se-nos-esta-yendo-la-olla/","type":"video","providerNameSlug":"wordpress-tv","responsive":true,"className":"wp-embed-aspect-16-9 wp-has-aspect-ratio"} -->
+<figure class="wp-block-embed is-type-video is-provider-wordpress-tv wp-block-embed-wordpress-tv wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
+https://wordpress.tv/2026/10/19/fomo-jomo-se-nos-esta-yendo-la-olla/
+</div></figure>
+<!-- /wp:embed -->
+
+<!-- wp:group {"className":"wcgal-reels","layout":{"type":"default"}} -->
+<div class="wp-block-group wcgal-reels"><!-- wp:paragraph {"className":"wcgal-reels-label"} -->
+<p class="wcgal-reels-label">Reels de la charla</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:group {"className":"wcgal-reels-list","layout":{"type":"default"}} -->
+<div class="wp-block-group wcgal-reels-list"></div>
+<!-- /wp:group --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"wcgal-video","layout":{"type":"default"}} -->
+<div class="wp-block-group wcgal-video"><!-- wp:paragraph {"className":"wcgal-video-meta"} -->
+<p class="wcgal-video-meta">Sábado 17 · 18:30</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3,"className":"wcgal-video-title","anchor":"cierre-wordcamp-galicia-2026"} -->
+<h3 class="wp-block-heading wcgal-video-title" id="cierre-wordcamp-galicia-2026"><a href="https://galicia.wordcamp.org/2026/session/cierre/">Cierre de la WordCamp Galicia 2026</a></h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"className":"wcgal-video-speakers"} -->
+<p class="wcgal-video-speakers">Con Carla Pumutxa, Carlos Longarela y Mónica Saavedra</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:embed {"url":"https://wordpress.tv/2026/10/19/cierre-wordcamp-galicia-2026/","type":"video","providerNameSlug":"wordpress-tv","responsive":true,"className":"wp-embed-aspect-16-9 wp-has-aspect-ratio"} -->
+<figure class="wp-block-embed is-type-video is-provider-wordpress-tv wp-block-embed-wordpress-tv wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
+https://wordpress.tv/2026/10/19/cierre-wordcamp-galicia-2026/
+</div></figure>
+<!-- /wp:embed -->
+
+<!-- wp:group {"className":"wcgal-reels","layout":{"type":"default"}} -->
+<div class="wp-block-group wcgal-reels"><!-- wp:paragraph {"className":"wcgal-reels-label"} -->
+<p class="wcgal-reels-label">Reels de la charla</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:group {"className":"wcgal-reels-list","layout":{"type":"default"}} -->
+<div class="wp-block-group wcgal-reels-list"></div>
+<!-- /wp:group --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group -->
+
+<!-- wp:heading {"className":"wcgal-videos-day"} -->
+<h2 class="wp-block-heading wcgal-videos-day">Domingo 18 de octubre</h2>
+<!-- /wp:heading -->
+
+<!-- wp:group {"className":"wcgal-video","layout":{"type":"default"}} -->
+<div class="wp-block-group wcgal-video"><!-- wp:paragraph {"className":"wcgal-video-meta"} -->
+<p class="wcgal-video-meta">Domingo 18 · 10:30 · Sala contributor · Español</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3,"className":"wcgal-video-title","anchor":"mesa-redonda-comunidades"} -->
+<h3 class="wp-block-heading wcgal-video-title" id="mesa-redonda-comunidades"><a href="https://galicia.wordcamp.org/2026/session/mesa-redonda-comunidades/">Mesa redonda Comunidades</a></h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"className":"wcgal-video-speakers"} -->
+<p class="wcgal-video-speakers">Con Andrea Magán Rey, Carolina González, Iago Rivas, Ignacio Espósito, Jesús Ángel Pérez-Roc, Naiara Manteiga y Wajari Velásquez</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:embed {"url":"https://wordpress.tv/2026/10/19/mesa-redonda-comunidades/","type":"video","providerNameSlug":"wordpress-tv","responsive":true,"className":"wp-embed-aspect-16-9 wp-has-aspect-ratio"} -->
+<figure class="wp-block-embed is-type-video is-provider-wordpress-tv wp-block-embed-wordpress-tv wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
+https://wordpress.tv/2026/10/19/mesa-redonda-comunidades/
+</div></figure>
+<!-- /wp:embed -->
+
+<!-- wp:group {"className":"wcgal-reels","layout":{"type":"default"}} -->
+<div class="wp-block-group wcgal-reels"><!-- wp:paragraph {"className":"wcgal-reels-label"} -->
+<p class="wcgal-reels-label">Reels de la charla</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:group {"className":"wcgal-reels-list","layout":{"type":"default"}} -->
+<div class="wp-block-group wcgal-reels-list"></div>
+<!-- /wp:group --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group -->

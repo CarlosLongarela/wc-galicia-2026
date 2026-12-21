@@ -903,3 +903,223 @@ li.wcb_organizer:nth-of-type(even) .mask-organizer img {
 		mask-size: 246px;
 	}
 }
+
+/* ==========================================================================
+   Página de vídeos (WordPress.tv) con reels por charla
+   Marcado: videos-blocks-gl.txt / videos-blocks-es.txt
+   - .wcgal-videos        envoltorio ancho de toda la lista
+   - .wcgal-video         tarjeta de una charla (vídeo principal)
+   - .wcgal-reels         bloque de reels; se oculta solo mientras está vacío
+   - .wcgal-reels-list    fila de reels con scroll lateral
+   - .wcgal-reels--3x4    (opcional, en .wcgal-reels-list) reels 3:4 en vez de 9:16
+   ========================================================================== */
+
+.wcgal-videos-day {
+	margin-top: var(--wp--preset--spacing--50, 3rem) !important;
+	margin-bottom: var(--wp--preset--spacing--20, 1rem) !important;
+	text-align: center;
+	color: var(--wp--preset--color--accent-4);
+	font-family: var(--wp--preset--font-family--love-ya-like-a-sister, inherit);
+}
+
+.wcgal-video {
+	margin-top: var(--wp--preset--spacing--30, 2rem) !important;
+	padding: clamp(16px, 3vw, 32px);
+	background: var(--wp--preset--color--base-2);
+	border-radius: 10px 5px;
+	box-shadow: 6px 6px 0 0 var(--wp--preset--color--accent-3);
+}
+
+.wcgal-video:nth-of-type(even) {
+	box-shadow: 6px 6px 0 0 var(--wp--preset--color--custom-yellow);
+}
+
+.wcgal-video > * + * {
+	margin-top: 12px !important;
+}
+
+.wcgal-video-meta {
+	display: inline-block;
+	margin: 0 !important;
+	padding: 4px 12px;
+	border-radius: 10px 5px;
+	background: var(--wp--preset--color--custom-yellow);
+	color: var(--wp--preset--color--accent-4);
+	font-size: 0.8125rem;
+	font-weight: 700;
+	letter-spacing: 0.02em;
+	text-transform: uppercase;
+}
+
+.wcgal-video-title {
+	margin-top: 12px !important;
+	margin-bottom: 0 !important;
+	color: var(--wp--preset--color--accent-4);
+	line-height: 1.2;
+}
+
+.wcgal-video-title a {
+	color: inherit;
+	text-decoration: none;
+}
+
+.wcgal-video-title a:hover,
+.wcgal-video-title a:focus-visible {
+	text-decoration: underline;
+	text-underline-offset: 4px;
+}
+
+.wcgal-video-speakers {
+	margin-top: 4px !important;
+	color: var(--wp--preset--color--contrast);
+}
+
+.wcgal-video > .wp-block-embed {
+	margin-top: 20px !important;
+	margin-bottom: 0;
+}
+
+.wcgal-video > .wp-block-embed .wp-block-embed__wrapper {
+	position: relative;
+	aspect-ratio: 16 / 9;
+	border-radius: 10px 5px;
+	overflow: hidden;
+	background: var(--wp--preset--color--accent-4);
+}
+
+.wcgal-video > .wp-block-embed .wp-block-embed__wrapper::before {
+	display: none !important;
+}
+
+.wcgal-video > .wp-block-embed .wp-block-embed__wrapper iframe {
+	position: absolute;
+	inset: 0;
+	width: 100%;
+	height: 100%;
+}
+
+/* Reels: el bloque no se ve hasta que tenga al menos un vídeo */
+.wcgal-reels:not(:has(.wcgal-reels-list > *)) {
+	display: none;
+}
+
+.wcgal-reels {
+	margin-top: 24px !important;
+}
+
+.wcgal-reels > * {
+	margin-top: 0 !important;
+}
+
+.wcgal-reels-label {
+	margin-bottom: 10px !important;
+	color: var(--wp--preset--color--accent-4);
+	font-weight: 700;
+}
+
+/* Fila de reels: caben 4 por vista; con 5 o más se asoma el siguiente
+   y la fila se desplaza en horizontal */
+.wcgal-reels-list {
+	--wcgal-reels-gap: 16px;
+	--wcgal-reels-visible: 4;
+	--wcgal-reel-ratio: 9 / 16;
+	display: grid !important;
+	grid-auto-flow: column;
+	grid-template-columns: none !important;
+	grid-auto-columns: calc((100% - (var(--wcgal-reels-visible) - 1) * var(--wcgal-reels-gap)) / var(--wcgal-reels-visible));
+	gap: var(--wcgal-reels-gap) !important;
+	overflow-x: auto;
+	overscroll-behavior-x: contain;
+	scroll-snap-type: x mandatory;
+	padding-bottom: 12px;
+	scrollbar-width: thin;
+	scrollbar-color: var(--wp--preset--color--accent-3) transparent;
+}
+
+.wcgal-reels-list:has(> :nth-child(5)) {
+	--wcgal-reels-visible: 4.4;
+}
+
+.wcgal-reels-list.wcgal-reels--3x4 {
+	--wcgal-reel-ratio: 3 / 4;
+}
+
+.wcgal-reels-list:focus-visible {
+	outline: 2px solid var(--wp--preset--color--accent-4);
+	outline-offset: 4px;
+}
+
+.wcgal-reels-list > * {
+	min-width: 0;
+	margin: 0 !important;
+	scroll-snap-align: start;
+}
+
+/* Reels incrustados (VideoPress, WordPress.tv, YouTube Shorts…) */
+.wcgal-reels-list .wp-block-embed__wrapper {
+	position: relative;
+	aspect-ratio: var(--wcgal-reel-ratio);
+	border-radius: 10px 5px;
+	overflow: hidden;
+	background: var(--wp--preset--color--accent-4);
+}
+
+.wcgal-reels-list .wp-block-embed__wrapper::before {
+	display: none !important;
+}
+
+.wcgal-reels-list .wp-block-embed__wrapper iframe {
+	position: absolute;
+	inset: 0;
+	width: 100%;
+	height: 100%;
+}
+
+/* Reels subidos a la mediateca (bloque Vídeo) */
+.wcgal-reels-list .wp-block-video video {
+	display: block;
+	width: 100%;
+	height: auto;
+	aspect-ratio: var(--wcgal-reel-ratio);
+	object-fit: cover;
+	border-radius: 10px 5px;
+	background: var(--wp--preset--color--accent-4);
+}
+
+.wcgal-reels-list figcaption {
+	margin: 8px 0 0;
+	font-size: 0.875rem;
+	line-height: 1.35;
+	text-align: start;
+	color: var(--wp--preset--color--contrast);
+}
+
+.wcgal-reels-list figcaption strong {
+	display: block;
+	color: var(--wp--preset--color--accent-4);
+}
+
+@media screen and (max-width: 781px) {
+	.wcgal-reels-list {
+		--wcgal-reels-visible: 3;
+	}
+
+	.wcgal-reels-list:has(> :nth-child(4)) {
+		--wcgal-reels-visible: 3.4;
+	}
+}
+
+@media screen and (max-width: 600px) {
+	.wcgal-video {
+		box-shadow: 4px 4px 0 0 var(--wp--preset--color--accent-3);
+	}
+
+	.wcgal-reels-list {
+		--wcgal-reels-gap: 12px;
+		--wcgal-reels-visible: 2;
+	}
+
+	.wcgal-reels-list:has(> :nth-child(3)) {
+		--wcgal-reels-visible: 2.4;
+	}
+}
