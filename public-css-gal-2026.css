@@ -1018,30 +1018,23 @@ li.wcb_organizer:nth-of-type(even) .mask-organizer img {
 }
 
 /* Fila de reels: caben 4 por vista; con 5 o más se asoma el siguiente
-   y la fila se desplaza en horizontal */
+   y la fila se desplaza en horizontal.
+   Ancho de columna = (100% - huecos) / reels visibles.
+   Sin variables CSS propias ni scroll-snap-type/scrollbar-*: el saneador
+   de CSS de WordCamp las elimina. */
 .wcgal-reels-list {
-	--wcgal-reels-gap: 16px;
-	--wcgal-reels-visible: 4;
-	--wcgal-reel-ratio: 9 / 16;
 	display: grid !important;
 	grid-auto-flow: column;
 	grid-template-columns: none !important;
-	grid-auto-columns: calc((100% - (var(--wcgal-reels-visible) - 1) * var(--wcgal-reels-gap)) / var(--wcgal-reels-visible));
-	gap: var(--wcgal-reels-gap) !important;
+	grid-auto-columns: calc((100% - 48px) / 4);
+	gap: 16px !important;
 	overflow-x: auto;
 	overscroll-behavior-x: contain;
-	scroll-snap-type: x mandatory;
 	padding-bottom: 12px;
-	scrollbar-width: thin;
-	scrollbar-color: var(--wp--preset--color--accent-3) transparent;
 }
 
 .wcgal-reels-list:has(> :nth-child(5)) {
-	--wcgal-reels-visible: 4.4;
-}
-
-.wcgal-reels-list.wcgal-reels--3x4 {
-	--wcgal-reel-ratio: 3 / 4;
+	grid-auto-columns: calc((100% - 54.4px) / 4.4);
 }
 
 .wcgal-reels-list:focus-visible {
@@ -1052,13 +1045,12 @@ li.wcb_organizer:nth-of-type(even) .mask-organizer img {
 .wcgal-reels-list > * {
 	min-width: 0;
 	margin: 0 !important;
-	scroll-snap-align: start;
 }
 
 /* Reels incrustados (VideoPress, WordPress.tv, YouTube Shorts…) */
 .wcgal-reels-list .wp-block-embed__wrapper {
 	position: relative;
-	aspect-ratio: var(--wcgal-reel-ratio);
+	aspect-ratio: 9 / 16;
 	border-radius: 10px 5px;
 	overflow: hidden;
 	background: var(--wp--preset--color--accent-4);
@@ -1080,10 +1072,16 @@ li.wcb_organizer:nth-of-type(even) .mask-organizer img {
 	display: block;
 	width: 100%;
 	height: auto;
-	aspect-ratio: var(--wcgal-reel-ratio);
+	aspect-ratio: 9 / 16;
 	object-fit: cover;
 	border-radius: 10px 5px;
 	background: var(--wp--preset--color--accent-4);
+}
+
+/* Variante para reels 3:4 */
+.wcgal-reels--3x4 .wp-block-embed__wrapper,
+.wcgal-reels--3x4 .wp-block-video video {
+	aspect-ratio: 3 / 4;
 }
 
 .wcgal-reels-list figcaption {
@@ -1101,11 +1099,11 @@ li.wcb_organizer:nth-of-type(even) .mask-organizer img {
 
 @media screen and (max-width: 781px) {
 	.wcgal-reels-list {
-		--wcgal-reels-visible: 3;
+		grid-auto-columns: calc((100% - 32px) / 3);
 	}
 
 	.wcgal-reels-list:has(> :nth-child(4)) {
-		--wcgal-reels-visible: 3.4;
+		grid-auto-columns: calc((100% - 38.4px) / 3.4);
 	}
 }
 
@@ -1115,11 +1113,11 @@ li.wcb_organizer:nth-of-type(even) .mask-organizer img {
 	}
 
 	.wcgal-reels-list {
-		--wcgal-reels-gap: 12px;
-		--wcgal-reels-visible: 2;
+		grid-auto-columns: calc((100% - 12px) / 2);
+		gap: 12px !important;
 	}
 
 	.wcgal-reels-list:has(> :nth-child(3)) {
-		--wcgal-reels-visible: 2.4;
+		grid-auto-columns: calc((100% - 16.8px) / 2.4);
 	}
 }
