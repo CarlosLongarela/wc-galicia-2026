@@ -9,7 +9,14 @@ Toda la funcionalidad son bloques nativos más el CSS de `public-css-gal-2026.cs
 1. Crea la página «Vídeos» en gallego (`/2026/videos/`) y otra en castellano (`/2026/es/videos/`).
 2. En el editor, abre el **Editor de código** (⋮ → Editor de código), pega el contenido
    de `videos-blocks-gl.txt` o de `videos-blocks-es.txt` y vuelve al editor visual.
-3. El CSS llega con Remote CSS al publicar los cambios de este repositorio.
+3. El CSS llega con Remote CSS al publicar los cambios de este repositorio. Si tras el push
+   no se actualiza, pulsa **Apariencia → CSS remoto → Actualizar**.
+
+Borradores ya creados: «Vídeos» en gallego (ID 10197) y en castellano (ID 10202, hija de
+Home_ES), con las plantillas `page-gl` y `page-es`.
+
+> **Ojo con el CSS:** el saneador de Remote CSS de WordCamp elimina las variables CSS propias
+> (`--loquesea`), `scroll-snap-type` y `scrollbar-*`. Usa valores fijos.
 
 Cada charla es un grupo `wcgal-video` con: fecha, hora, sala e idioma; el título enlazado a
 su sesión del programa; los ponentes; el vídeo de WordPress.tv, y un bloque de reels vacío.
