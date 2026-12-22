@@ -907,23 +907,168 @@ li.wcb_organizer:nth-of-type(even) .mask-organizer img {
 /* ==========================================================================
    Página de vídeos (WordPress.tv) con reels por charla
    Marcado: videos-blocks-gl.txt / videos-blocks-es.txt
-   - .wcgal-videos        envoltorio ancho de toda la lista
+   - .wcgal-videos        envoltorio ancho de la página
+   - .wcgal-videos-stage  rejilla: charla elegida + lista lateral
+   - .wcgal-videos-nav    lista lateral de miniaturas, con scroll propio
+   - .wcgal-videos-main   todas las charlas; solo se ve la elegida
    - .wcgal-video         tarjeta de una charla (vídeo principal)
    - .wcgal-reels         bloque de reels; se oculta solo mientras está vacío
    - .wcgal-reels-list    fila de reels con scroll lateral
    - .wcgal-reels--3x4    (opcional, en .wcgal-reels-list) reels 3:4 en vez de 9:16
    ========================================================================== */
 
-.wcgal-videos-day {
-	margin-top: var(--wp--preset--spacing--50, 3rem) !important;
-	margin-bottom: var(--wp--preset--spacing--20, 1rem) !important;
-	text-align: center;
+.wcgal-videos-stage {
+	display: grid !important;
+	grid-template-columns: minmax(0, 1fr) 280px;
+	gap: 28px;
+	align-items: start;
+	margin-top: var(--wp--preset--spacing--30, 2rem) !important;
+}
+
+.wcgal-videos-stage > * {
+	min-width: 0;
+	margin: 0 !important;
+}
+
+.wcgal-videos-main {
+	grid-column: 1;
+	grid-row: 1;
+}
+
+/* Solo se ve la charla elegida; sin elegir ninguna, la primera.
+   El ancla (#rss) está en la miniatura, para que el navegador desplace la lista
+   hasta ella, y la tarjeta de su charla es #charla-rss. CSS no puede relacionar
+   las dos: hace falta una línea por charla.
+   Las reglas que ocultan llevan :has() a propósito: un navegador que no lo
+   entienda las ignora y muestra todas las charlas seguidas. */
+.wcgal-videos-stage:not(:has(.wcgal-videos-nav-list > :target)) .wcgal-video:not(:first-child),
+.wcgal-videos-stage:has(.wcgal-videos-nav-list > :target) .wcgal-video {
+	display: none;
+}
+
+.wcgal-videos-stage:has(#apertura:target) #charla-apertura,
+.wcgal-videos-stage:has(#browser-agent:target) #charla-browser-agent,
+.wcgal-videos-stage:has(#disenar-ia:target) #charla-disenar-ia,
+.wcgal-videos-stage:has(#houston:target) #charla-houston,
+.wcgal-videos-stage:has(#comezar-wp:target) #charla-comezar-wp,
+.wcgal-videos-stage:has(#expectativas:target) #charla-expectativas,
+.wcgal-videos-stage:has(#rss:target) #charla-rss,
+.wcgal-videos-stage:has(#checkout:target) #charla-checkout,
+.wcgal-videos-stage:has(#accesibilidad:target) #charla-accesibilidad,
+.wcgal-videos-stage:has(#open-source:target) #charla-open-source,
+.wcgal-videos-stage:has(#hreflang:target) #charla-hreflang,
+.wcgal-videos-stage:has(#profesionales-ia:target) #charla-profesionales-ia,
+.wcgal-videos-stage:has(#abilities:target) #charla-abilities,
+.wcgal-videos-stage:has(#legales:target) #charla-legales,
+.wcgal-videos-stage:has(#despliegues:target) #charla-despliegues,
+.wcgal-videos-stage:has(#futuro-ia:target) #charla-futuro-ia,
+.wcgal-videos-stage:has(#fomo-jomo:target) #charla-fomo-jomo,
+.wcgal-videos-stage:has(#cierre:target) #charla-cierre,
+.wcgal-videos-stage:has(#comunidades:target) #charla-comunidades {
+	display: block;
+}
+
+/* Lista lateral de miniaturas */
+.wcgal-videos-nav {
+	grid-column: 2;
+	grid-row: 1;
+	position: sticky;
+	top: 24px;
+}
+
+.wcgal-videos-nav-title {
+	margin: 0 0 12px !important;
 	color: var(--wp--preset--color--accent-4);
-	font-family: var(--wp--preset--font-family--love-ya-like-a-sister, inherit);
+	font-size: 1.25rem;
+	line-height: 1.2;
+}
+
+.wcgal-videos-nav-list {
+	display: grid !important;
+	gap: 16px;
+	max-height: 620px;
+	padding-right: 12px;
+	overflow-x: hidden;
+	overflow-y: auto;
+	overscroll-behavior: contain;
+}
+
+.wcgal-videos-nav-list > .wp-block-image {
+	position: relative;
+	min-width: 0;
+	margin: 0 !important;
+	padding: 8px;
+	border-radius: 10px 5px;
+	background: var(--wp--preset--color--base-2);
+}
+
+.wcgal-videos-nav-list img {
+	display: block;
+	width: 100%;
+	height: auto;
+	aspect-ratio: 16 / 9;
+	object-fit: cover;
+	border-radius: 8px 4px;
+}
+
+.wcgal-videos-nav-list figcaption {
+	margin: 8px 0 0 !important;
+	color: var(--wp--preset--color--contrast);
+	font-size: 0.8125rem;
+	line-height: 1.35;
+	text-align: start;
+}
+
+.wcgal-videos-nav-list figcaption a {
+	color: var(--wp--preset--color--accent-4);
+	font-weight: 700;
+	text-decoration: none;
+}
+
+/* El enlace del título ocupa toda la miniatura */
+.wcgal-videos-nav-list figcaption a::after {
+	content: "";
+	position: absolute;
+	inset: 0;
+	border-radius: 10px 5px;
+}
+
+.wcgal-videos-nav-list figcaption a:hover {
+	text-decoration: underline;
+	text-underline-offset: 3px;
+}
+
+.wcgal-videos-nav-list figcaption a:focus-visible {
+	outline: none;
+}
+
+.wcgal-videos-nav-list figcaption a:focus-visible::after {
+	outline: 3px solid var(--wp--preset--color--accent-4);
+	outline-offset: -3px;
+}
+
+/* Miniatura de la charla que se está viendo */
+.wcgal-videos-nav-list > :target,
+.wcgal-videos-stage:not(:has(.wcgal-videos-nav-list > :target)) .wcgal-videos-nav-list > :first-child {
+	background: var(--wp--preset--color--custom-yellow);
+}
+
+/* Posición al cargar con ancla: la ficha entera a la vista. Las dos últimas
+   miniaturas no pueden subir más en la lista y necesitan más margen. */
+.wcgal-videos-nav-list > .wp-block-image {
+	scroll-margin-top: 80px;
+}
+
+.wcgal-videos-nav-list > .wp-block-image:nth-last-child(2) {
+	scroll-margin-top: 260px;
+}
+
+.wcgal-videos-nav-list > .wp-block-image:last-child {
+	scroll-margin-top: 480px;
 }
 
 .wcgal-video {
-	margin-top: var(--wp--preset--spacing--30, 2rem) !important;
+	margin: 0 6px 6px 0 !important;
 	padding: clamp(16px, 3vw, 32px);
 	background: var(--wp--preset--color--base-2);
 	border-radius: 10px 5px;
@@ -1095,6 +1240,43 @@ li.wcb_organizer:nth-of-type(even) .mask-organizer img {
 .wcgal-reels-list figcaption strong {
 	display: block;
 	color: var(--wp--preset--color--accent-4);
+}
+
+/* Deja a la vista el título de la lista y el borde de la ficha */
+@media screen and (min-width: 1024px) {
+	html:has(.wcgal-videos-nav-list > :target) {
+		scroll-padding-top: 68px;
+	}
+}
+
+/* Tableta y móvil: la lista pasa a ser una fila horizontal sobre el vídeo */
+@media screen and (max-width: 1023px) {
+	.wcgal-videos-stage {
+		grid-template-columns: minmax(0, 1fr);
+		gap: 20px;
+	}
+
+	.wcgal-videos-nav,
+	.wcgal-videos-main {
+		position: static;
+		grid-column: 1;
+		grid-row: auto;
+	}
+
+	.wcgal-videos-nav-list {
+		grid-auto-flow: column;
+		grid-auto-columns: 200px;
+		gap: 12px;
+		max-height: none;
+		padding: 0 0 12px;
+		overflow-x: auto;
+		overflow-y: hidden;
+	}
+
+	.wcgal-videos-nav-list > .wp-block-image:nth-child(n) {
+		scroll-margin-top: 60px;
+		scroll-margin-left: 40px;
+	}
 }
 
 @media screen and (max-width: 781px) {

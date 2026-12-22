@@ -1,19 +1,101 @@
-<!-- wp:group {"align":"wide","className":"wcgal-videos","layout":{"type":"constrained","contentSize":"860px"}} -->
+<!-- wp:group {"align":"wide","className":"wcgal-videos","layout":{"type":"default"}} -->
 <div class="wp-block-group alignwide wcgal-videos"><!-- wp:paragraph {"className":"wcgal-videos-intro"} -->
-<p class="wcgal-videos-intro">Todas as charlas da WordCamp Galicia 2026 gravadas por WordPress.tv, na orde do programa.</p>
+<p class="wcgal-videos-intro">Todas as charlas da WordCamp Galicia 2026 gravadas por WordPress.tv, na orde do programa. Escolle unha na lista para vela cos seus reels.</p>
 <!-- /wp:paragraph -->
 
-<!-- wp:heading {"className":"wcgal-videos-day"} -->
-<h2 class="wp-block-heading wcgal-videos-day">Sábado 17 de outubro</h2>
+<!-- wp:group {"className":"wcgal-videos-stage","layout":{"type":"default"}} -->
+<div class="wp-block-group wcgal-videos-stage"><!-- wp:group {"className":"wcgal-videos-nav","layout":{"type":"default"}} -->
+<div class="wp-block-group wcgal-videos-nav"><!-- wp:heading {"className":"wcgal-videos-nav-title"} -->
+<h2 class="wp-block-heading wcgal-videos-nav-title">Todas as charlas</h2>
 <!-- /wp:heading -->
 
-<!-- wp:group {"className":"wcgal-video","layout":{"type":"default"}} -->
-<div class="wp-block-group wcgal-video"><!-- wp:paragraph {"className":"wcgal-video-meta"} -->
+<!-- wp:group {"className":"wcgal-videos-nav-list","layout":{"type":"default"}} -->
+<div class="wp-block-group wcgal-videos-nav-list"><!-- wp:image {"id":10215,"sizeSlug":"full","linkDestination":"none","anchor":"apertura"} -->
+<figure id="apertura" class="wp-block-image size-full"><img src="https://galicia.wordcamp.org/2026/files/2026/12/wcgal26-video-apertura.jpg" alt="" class="wp-image-10215"/><figcaption class="wp-element-caption">Sáb 17 · 9:30<br><a href="?charla=apertura#apertura">Apertura da WordCamp Galicia 2026</a></figcaption></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"id":10217,"sizeSlug":"full","linkDestination":"none","anchor":"browser-agent"} -->
+<figure id="browser-agent" class="wp-block-image size-full"><img src="https://galicia.wordcamp.org/2026/files/2026/12/wcgal26-video-browser-agent.jpg" alt="" class="wp-image-10217"/><figcaption class="wp-element-caption">Sáb 17 · 10:00<br><a href="?charla=browser-agent#browser-agent">The Browser is the Agent: Running Local, Autonomous AI in WordPress</a></figcaption></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"id":10216,"sizeSlug":"full","linkDestination":"none","anchor":"disenar-ia"} -->
+<figure id="disenar-ia" class="wp-block-image size-full"><img src="https://galicia.wordcamp.org/2026/files/2026/12/wcgal26-video-disenar-ia.jpg" alt="" class="wp-image-10216"/><figcaption class="wp-element-caption">Sáb 17 · 10:00<br><a href="?charla=disenar-ia#disenar-ia">Deseñar mellor en WordPress coa axuda de IA</a></figcaption></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"id":10218,"sizeSlug":"full","linkDestination":"none","anchor":"houston"} -->
+<figure id="houston" class="wp-block-image size-full"><img src="https://galicia.wordcamp.org/2026/files/2026/12/wcgal26-video-houston.jpg" alt="" class="wp-image-10218"/><figcaption class="wp-element-caption">Sáb 17 · 10:35<br><a href="?charla=houston#houston">Houston, temos un pedido: A odisea de internacionalizar o teu WooCommerce!</a></figcaption></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"id":10219,"sizeSlug":"full","linkDestination":"none","anchor":"comezar-wp"} -->
+<figure id="comezar-wp" class="wp-block-image size-full"><img src="https://galicia.wordcamp.org/2026/files/2026/12/wcgal26-video-comezar-wp.jpg" alt="" class="wp-image-10219"/><figcaption class="wp-element-caption">Sáb 17 · 11:10<br><a href="?charla=comezar-wp#comezar-wp">Que debería coñecer para comezar en WP?</a></figcaption></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"id":10220,"sizeSlug":"full","linkDestination":"none","anchor":"expectativas"} -->
+<figure id="expectativas" class="wp-block-image size-full"><img src="https://galicia.wordcamp.org/2026/files/2026/12/wcgal26-video-expectativas.jpg" alt="" class="wp-image-10220"/><figcaption class="wp-element-caption">Sáb 17 · 11:10<br><a href="?charla=expectativas#expectativas">Expectativas vs realidade, como con Shein pero agora falando do teu proxecto</a></figcaption></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"id":10222,"sizeSlug":"full","linkDestination":"none","anchor":"rss"} -->
+<figure id="rss" class="wp-block-image size-full"><img src="https://galicia.wordcamp.org/2026/files/2026/12/wcgal26-video-rss.jpg" alt="" class="wp-image-10222"/><figcaption class="wp-element-caption">Sáb 17 · 12:00<br><a href="?charla=rss#rss">O RSS está de volta! Ponte ao día cos feeds de WordPress</a></figcaption></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"id":10221,"sizeSlug":"full","linkDestination":"none","anchor":"checkout"} -->
+<figure id="checkout" class="wp-block-image size-full"><img src="https://galicia.wordcamp.org/2026/files/2026/12/wcgal26-video-checkout.jpg" alt="" class="wp-image-10221"/><figcaption class="wp-element-caption">Sáb 17 · 12:00<br><a href="?charla=checkout#checkout">Optimizar o checkout de WooCommerce segundo o tipo de negocio</a></figcaption></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"id":10223,"sizeSlug":"full","linkDestination":"none","anchor":"accesibilidad"} -->
+<figure id="accesibilidad" class="wp-block-image size-full"><img src="https://galicia.wordcamp.org/2026/files/2026/12/wcgal26-video-accesibilidad.jpg" alt="" class="wp-image-10223"/><figcaption class="wp-element-caption">Sáb 17 · 12:35<br><a href="?charla=accesibilidad#accesibilidad">WordPress para todos: demostrando a importancia da accesibilidade web</a></figcaption></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"id":10224,"sizeSlug":"full","linkDestination":"none","anchor":"open-source"} -->
+<figure id="open-source" class="wp-block-image size-full"><img src="https://galicia.wordcamp.org/2026/files/2026/12/wcgal26-video-open-source.jpg" alt="" class="wp-image-10224"/><figcaption class="wp-element-caption">Sáb 17 · 13:10<br><a href="?charla=open-source#open-source">Érase unha vez un proxecto Open Source</a></figcaption></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"id":10225,"sizeSlug":"full","linkDestination":"none","anchor":"hreflang"} -->
+<figure id="hreflang" class="wp-block-image size-full"><img src="https://galicia.wordcamp.org/2026/files/2026/12/wcgal26-video-hreflang.jpg" alt="" class="wp-image-10225"/><figcaption class="wp-element-caption">Sáb 17 · 13:10<br><a href="?charla=hreflang#hreflang">A túa web é multilingüe pero Google non o entende? As claves de hreflang en WordPress</a></figcaption></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"id":10226,"sizeSlug":"full","linkDestination":"none","anchor":"profesionales-ia"} -->
+<figure id="profesionales-ia" class="wp-block-image size-full"><img src="https://galicia.wordcamp.org/2026/files/2026/12/wcgal26-video-profesionales-ia.jpg" alt="" class="wp-image-10226"/><figcaption class="wp-element-caption">Sáb 17 · 15:30<br><a href="?charla=profesionales-ia#profesionales-ia">O futuro dos profesionais coa IA</a></figcaption></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"id":10227,"sizeSlug":"full","linkDestination":"none","anchor":"abilities"} -->
+<figure id="abilities" class="wp-block-image size-full"><img src="https://galicia.wordcamp.org/2026/files/2026/12/wcgal26-video-abilities.jpg" alt="" class="wp-image-10227"/><figcaption class="wp-element-caption">Sáb 17 · 16:30<br><a href="?charla=abilities#abilities">Coding the Future: A Developer’s Guide to Registering WordPress Abilities</a></figcaption></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"id":10228,"sizeSlug":"full","linkDestination":"none","anchor":"legales"} -->
+<figure id="legales" class="wp-block-image size-full"><img src="https://galicia.wordcamp.org/2026/files/2026/12/wcgal26-video-legales.jpg" alt="" class="wp-image-10228"/><figcaption class="wp-element-caption">Sáb 17 · 16:30<br><a href="?charla=legales#legales">Os 10 erros legais máis comúns en sitios web creados con WordPress</a></figcaption></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"id":10229,"sizeSlug":"full","linkDestination":"none","anchor":"despliegues"} -->
+<figure id="despliegues" class="wp-block-image size-full"><img src="https://galicia.wordcamp.org/2026/files/2026/12/wcgal26-video-despliegues.jpg" alt="" class="wp-image-10229"/><figcaption class="wp-element-caption">Sáb 17 · 17:30<br><a href="?charla=despliegues#despliegues">Implementacións áxiles de WordPress con IA</a></figcaption></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"id":10231,"sizeSlug":"full","linkDestination":"none","anchor":"futuro-ia"} -->
+<figure id="futuro-ia" class="wp-block-image size-full"><img src="https://galicia.wordcamp.org/2026/files/2026/12/wcgal26-video-futuro-ia.jpg" alt="" class="wp-image-10231"/><figcaption class="wp-element-caption">Sáb 17 · 17:30<br><a href="?charla=futuro-ia#futuro-ia">O futuro da IA en WordPress: Orquestrando a Interactivity API, Block Bindings e LLMs</a></figcaption></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"id":10230,"sizeSlug":"full","linkDestination":"none","anchor":"fomo-jomo"} -->
+<figure id="fomo-jomo" class="wp-block-image size-full"><img src="https://galicia.wordcamp.org/2026/files/2026/12/wcgal26-video-fomo-jomo.jpg" alt="" class="wp-image-10230"/><figcaption class="wp-element-caption">Sáb 17 · 18:00<br><a href="?charla=fomo-jomo#fomo-jomo">FOMO / JOMO: desconferencia volvendo tolos?</a></figcaption></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"id":10232,"sizeSlug":"full","linkDestination":"none","anchor":"cierre"} -->
+<figure id="cierre" class="wp-block-image size-full"><img src="https://galicia.wordcamp.org/2026/files/2026/12/wcgal26-video-cierre.jpg" alt="" class="wp-image-10232"/><figcaption class="wp-element-caption">Sáb 17 · 18:30<br><a href="?charla=cierre#cierre">Peche da WordCamp Galicia 2026</a></figcaption></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"id":10233,"sizeSlug":"full","linkDestination":"none","anchor":"comunidades"} -->
+<figure id="comunidades" class="wp-block-image size-full"><img src="https://galicia.wordcamp.org/2026/files/2026/12/wcgal26-video-comunidades.jpg" alt="" class="wp-image-10233"/><figcaption class="wp-element-caption">Dom 18 · 10:30<br><a href="?charla=comunidades#comunidades">Mesa redonda Comunidades</a></figcaption></figure>
+<!-- /wp:image --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"wcgal-videos-main","layout":{"type":"default"}} -->
+<div class="wp-block-group wcgal-videos-main"><!-- wp:group {"anchor":"charla-apertura","className":"wcgal-video","layout":{"type":"default"}} -->
+<div id="charla-apertura" class="wp-block-group wcgal-video"><!-- wp:paragraph {"className":"wcgal-video-meta"} -->
 <p class="wcgal-video-meta">Sábado 17 · 9:30</p>
 <!-- /wp:paragraph -->
 
-<!-- wp:heading {"level":3,"className":"wcgal-video-title","anchor":"apertura-wordcamp-galicia-2026"} -->
-<h3 class="wp-block-heading wcgal-video-title" id="apertura-wordcamp-galicia-2026"><a href="https://galicia.wordcamp.org/2026/session/benvida-a-wordcamp/">Apertura da WordCamp Galicia 2026</a></h3>
+<!-- wp:heading {"level":3,"className":"wcgal-video-title"} -->
+<h3 class="wp-block-heading wcgal-video-title"><a href="https://galicia.wordcamp.org/2026/session/benvida-a-wordcamp/">Apertura da WordCamp Galicia 2026</a></h3>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"className":"wcgal-video-speakers"} -->
@@ -37,13 +119,13 @@ https://wordpress.tv/2026/10/19/apertura-wordcamp-galicia-2026/
 <!-- /wp:group --></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"className":"wcgal-video","layout":{"type":"default"}} -->
-<div class="wp-block-group wcgal-video"><!-- wp:paragraph {"className":"wcgal-video-meta"} -->
+<!-- wp:group {"anchor":"charla-browser-agent","className":"wcgal-video","layout":{"type":"default"}} -->
+<div id="charla-browser-agent" class="wp-block-group wcgal-video"><!-- wp:paragraph {"className":"wcgal-video-meta"} -->
 <p class="wcgal-video-meta">Sábado 17 · 10:00 · Salón de actos · Inglés</p>
 <!-- /wp:paragraph -->
 
-<!-- wp:heading {"level":3,"className":"wcgal-video-title","anchor":"the-browser-is-the-agent-running-local-autonomous-ai-in-word"} -->
-<h3 class="wp-block-heading wcgal-video-title" id="the-browser-is-the-agent-running-local-autonomous-ai-in-word"><a href="https://galicia.wordcamp.org/2026/session/the-browser-is-the-agent-running-local-autonomous-ai-in-wordpress-gl/">The Browser is the Agent: Running Local, Autonomous AI in WordPress</a></h3>
+<!-- wp:heading {"level":3,"className":"wcgal-video-title"} -->
+<h3 class="wp-block-heading wcgal-video-title"><a href="https://galicia.wordcamp.org/2026/session/the-browser-is-the-agent-running-local-autonomous-ai-in-wordpress-gl/">The Browser is the Agent: Running Local, Autonomous AI in WordPress</a></h3>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"className":"wcgal-video-speakers"} -->
@@ -67,13 +149,13 @@ https://wordpress.tv/2026/10/19/the-browser-is-the-agent-running-local-autonomou
 <!-- /wp:group --></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"className":"wcgal-video","layout":{"type":"default"}} -->
-<div class="wp-block-group wcgal-video"><!-- wp:paragraph {"className":"wcgal-video-meta"} -->
+<!-- wp:group {"anchor":"charla-disenar-ia","className":"wcgal-video","layout":{"type":"default"}} -->
+<div id="charla-disenar-ia" class="wp-block-group wcgal-video"><!-- wp:paragraph {"className":"wcgal-video-meta"} -->
 <p class="wcgal-video-meta">Sábado 17 · 10:00 · Salón de grados · Castelán</p>
 <!-- /wp:paragraph -->
 
-<!-- wp:heading {"level":3,"className":"wcgal-video-title","anchor":"disenar-mejor-en-wordpress-con-ayuda-de-ia"} -->
-<h3 class="wp-block-heading wcgal-video-title" id="disenar-mejor-en-wordpress-con-ayuda-de-ia"><a href="https://galicia.wordcamp.org/2026/session/desenar-mellor-en-wordpress-coa-axuda-de-ia/">Deseñar mellor en WordPress coa axuda de IA</a></h3>
+<!-- wp:heading {"level":3,"className":"wcgal-video-title"} -->
+<h3 class="wp-block-heading wcgal-video-title"><a href="https://galicia.wordcamp.org/2026/session/desenar-mellor-en-wordpress-coa-axuda-de-ia/">Deseñar mellor en WordPress coa axuda de IA</a></h3>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"className":"wcgal-video-speakers"} -->
@@ -97,13 +179,13 @@ https://wordpress.tv/2026/10/19/disenar-mejor-en-wordpress-con-ayuda-de-ia/
 <!-- /wp:group --></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"className":"wcgal-video","layout":{"type":"default"}} -->
-<div class="wp-block-group wcgal-video"><!-- wp:paragraph {"className":"wcgal-video-meta"} -->
+<!-- wp:group {"anchor":"charla-houston","className":"wcgal-video","layout":{"type":"default"}} -->
+<div id="charla-houston" class="wp-block-group wcgal-video"><!-- wp:paragraph {"className":"wcgal-video-meta"} -->
 <p class="wcgal-video-meta">Sábado 17 · 10:35 · Salón de actos · Galego</p>
 <!-- /wp:paragraph -->
 
-<!-- wp:heading {"level":3,"className":"wcgal-video-title","anchor":"houston-temos-un-pedido-a-odisea-de-internacionalizar-o-teu"} -->
-<h3 class="wp-block-heading wcgal-video-title" id="houston-temos-un-pedido-a-odisea-de-internacionalizar-o-teu"><a href="https://galicia.wordcamp.org/2026/session/houston-temos-un-pedido-a-odisea-de-internalizar-o-teu-woocommerce/">Houston, temos un pedido: A odisea de internacionalizar o teu WooCommerce!</a></h3>
+<!-- wp:heading {"level":3,"className":"wcgal-video-title"} -->
+<h3 class="wp-block-heading wcgal-video-title"><a href="https://galicia.wordcamp.org/2026/session/houston-temos-un-pedido-a-odisea-de-internalizar-o-teu-woocommerce/">Houston, temos un pedido: A odisea de internacionalizar o teu WooCommerce!</a></h3>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"className":"wcgal-video-speakers"} -->
@@ -127,13 +209,13 @@ https://wordpress.tv/2026/10/19/houston-temos-un-pedido-a-odisea-de-internaciona
 <!-- /wp:group --></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"className":"wcgal-video","layout":{"type":"default"}} -->
-<div class="wp-block-group wcgal-video"><!-- wp:paragraph {"className":"wcgal-video-meta"} -->
+<!-- wp:group {"anchor":"charla-comezar-wp","className":"wcgal-video","layout":{"type":"default"}} -->
+<div id="charla-comezar-wp" class="wp-block-group wcgal-video"><!-- wp:paragraph {"className":"wcgal-video-meta"} -->
 <p class="wcgal-video-meta">Sábado 17 · 11:10 · Salón de actos · Galego</p>
 <!-- /wp:paragraph -->
 
-<!-- wp:heading {"level":3,"className":"wcgal-video-title","anchor":"que-deberia-conecer-para-comezar-en-wp"} -->
-<h3 class="wp-block-heading wcgal-video-title" id="que-deberia-conecer-para-comezar-en-wp"><a href="https://galicia.wordcamp.org/2026/session/que-deberia-conecer-para-comezar-en-wp-gl/">Que debería coñecer para comezar en WP?</a></h3>
+<!-- wp:heading {"level":3,"className":"wcgal-video-title"} -->
+<h3 class="wp-block-heading wcgal-video-title"><a href="https://galicia.wordcamp.org/2026/session/que-deberia-conecer-para-comezar-en-wp-gl/">Que debería coñecer para comezar en WP?</a></h3>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"className":"wcgal-video-speakers"} -->
@@ -157,13 +239,13 @@ https://wordpress.tv/2026/10/19/que-deberia-conecer-para-comezar-en-wp/
 <!-- /wp:group --></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"className":"wcgal-video","layout":{"type":"default"}} -->
-<div class="wp-block-group wcgal-video"><!-- wp:paragraph {"className":"wcgal-video-meta"} -->
+<!-- wp:group {"anchor":"charla-expectativas","className":"wcgal-video","layout":{"type":"default"}} -->
+<div id="charla-expectativas" class="wp-block-group wcgal-video"><!-- wp:paragraph {"className":"wcgal-video-meta"} -->
 <p class="wcgal-video-meta">Sábado 17 · 11:10 · Salón de grados · Castelán</p>
 <!-- /wp:paragraph -->
 
-<!-- wp:heading {"level":3,"className":"wcgal-video-title","anchor":"expectativas-vs-realidad-como-con-shein-pero-ahora-hablando"} -->
-<h3 class="wp-block-heading wcgal-video-title" id="expectativas-vs-realidad-como-con-shein-pero-ahora-hablando"><a href="https://galicia.wordcamp.org/2026/session/expectativas-vs-realidade-como-con-shein-pero-agora-falando-do-teu-proxecto/">Expectativas vs realidade, como con Shein pero agora falando do teu proxecto</a></h3>
+<!-- wp:heading {"level":3,"className":"wcgal-video-title"} -->
+<h3 class="wp-block-heading wcgal-video-title"><a href="https://galicia.wordcamp.org/2026/session/expectativas-vs-realidade-como-con-shein-pero-agora-falando-do-teu-proxecto/">Expectativas vs realidade, como con Shein pero agora falando do teu proxecto</a></h3>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"className":"wcgal-video-speakers"} -->
@@ -187,13 +269,13 @@ https://wordpress.tv/2026/10/19/expectativas-vs-realidad-como-con-shein-pero-aho
 <!-- /wp:group --></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"className":"wcgal-video","layout":{"type":"default"}} -->
-<div class="wp-block-group wcgal-video"><!-- wp:paragraph {"className":"wcgal-video-meta"} -->
+<!-- wp:group {"anchor":"charla-rss","className":"wcgal-video","layout":{"type":"default"}} -->
+<div id="charla-rss" class="wp-block-group wcgal-video"><!-- wp:paragraph {"className":"wcgal-video-meta"} -->
 <p class="wcgal-video-meta">Sábado 17 · 12:00 · Salón de actos · Galego</p>
 <!-- /wp:paragraph -->
 
-<!-- wp:heading {"level":3,"className":"wcgal-video-title","anchor":"o-rss-esta-de-volta-ponte-ao-dia-cos-feeds-de-wordpress"} -->
-<h3 class="wp-block-heading wcgal-video-title" id="o-rss-esta-de-volta-ponte-ao-dia-cos-feeds-de-wordpress"><a href="https://galicia.wordcamp.org/2026/session/o-rss-esta-de-volta-ponte-ao-dia-cos-feeds-de-wordpress/">O RSS está de volta! Ponte ao día cos feeds de WordPress</a></h3>
+<!-- wp:heading {"level":3,"className":"wcgal-video-title"} -->
+<h3 class="wp-block-heading wcgal-video-title"><a href="https://galicia.wordcamp.org/2026/session/o-rss-esta-de-volta-ponte-ao-dia-cos-feeds-de-wordpress/">O RSS está de volta! Ponte ao día cos feeds de WordPress</a></h3>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"className":"wcgal-video-speakers"} -->
@@ -217,13 +299,13 @@ https://wordpress.tv/2026/10/19/o-rss-esta-de-volta-ponte-ao-dia-cos-feeds-de-wo
 <!-- /wp:group --></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"className":"wcgal-video","layout":{"type":"default"}} -->
-<div class="wp-block-group wcgal-video"><!-- wp:paragraph {"className":"wcgal-video-meta"} -->
+<!-- wp:group {"anchor":"charla-checkout","className":"wcgal-video","layout":{"type":"default"}} -->
+<div id="charla-checkout" class="wp-block-group wcgal-video"><!-- wp:paragraph {"className":"wcgal-video-meta"} -->
 <p class="wcgal-video-meta">Sábado 17 · 12:00 · Salón de grados · Castelán</p>
 <!-- /wp:paragraph -->
 
-<!-- wp:heading {"level":3,"className":"wcgal-video-title","anchor":"optimizar-el-checkout-de-woocommerce-segun-el-tipo-de-negoci"} -->
-<h3 class="wp-block-heading wcgal-video-title" id="optimizar-el-checkout-de-woocommerce-segun-el-tipo-de-negoci"><a href="https://galicia.wordcamp.org/2026/session/optimizar-o-checkout-de-woocommerce-segundo-o-tipo-de-negocio/">Optimizar o checkout de WooCommerce segundo o tipo de negocio</a></h3>
+<!-- wp:heading {"level":3,"className":"wcgal-video-title"} -->
+<h3 class="wp-block-heading wcgal-video-title"><a href="https://galicia.wordcamp.org/2026/session/optimizar-o-checkout-de-woocommerce-segundo-o-tipo-de-negocio/">Optimizar o checkout de WooCommerce segundo o tipo de negocio</a></h3>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"className":"wcgal-video-speakers"} -->
@@ -247,13 +329,13 @@ https://wordpress.tv/2026/10/19/optimizar-el-checkout-de-woocommerce-segun-el-ti
 <!-- /wp:group --></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"className":"wcgal-video","layout":{"type":"default"}} -->
-<div class="wp-block-group wcgal-video"><!-- wp:paragraph {"className":"wcgal-video-meta"} -->
+<!-- wp:group {"anchor":"charla-accesibilidad","className":"wcgal-video","layout":{"type":"default"}} -->
+<div id="charla-accesibilidad" class="wp-block-group wcgal-video"><!-- wp:paragraph {"className":"wcgal-video-meta"} -->
 <p class="wcgal-video-meta">Sábado 17 · 12:35 · Salón de actos · Castelán</p>
 <!-- /wp:paragraph -->
 
-<!-- wp:heading {"level":3,"className":"wcgal-video-title","anchor":"wordpress-para-todos-demostrando-la-importancia-de-la-accesi"} -->
-<h3 class="wp-block-heading wcgal-video-title" id="wordpress-para-todos-demostrando-la-importancia-de-la-accesi"><a href="https://galicia.wordcamp.org/2026/session/wordpress-para-todos-demostrando-a-importancia-da-accesibilidade-web/">WordPress para todos: demostrando a importancia da accesibilidade web</a></h3>
+<!-- wp:heading {"level":3,"className":"wcgal-video-title"} -->
+<h3 class="wp-block-heading wcgal-video-title"><a href="https://galicia.wordcamp.org/2026/session/wordpress-para-todos-demostrando-a-importancia-da-accesibilidade-web/">WordPress para todos: demostrando a importancia da accesibilidade web</a></h3>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"className":"wcgal-video-speakers"} -->
@@ -277,13 +359,13 @@ https://wordpress.tv/2026/10/19/wordpress-para-todos-demostrando-la-importancia-
 <!-- /wp:group --></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"className":"wcgal-video","layout":{"type":"default"}} -->
-<div class="wp-block-group wcgal-video"><!-- wp:paragraph {"className":"wcgal-video-meta"} -->
+<!-- wp:group {"anchor":"charla-open-source","className":"wcgal-video","layout":{"type":"default"}} -->
+<div id="charla-open-source" class="wp-block-group wcgal-video"><!-- wp:paragraph {"className":"wcgal-video-meta"} -->
 <p class="wcgal-video-meta">Sábado 17 · 13:10 · Salón de actos · Galego</p>
 <!-- /wp:paragraph -->
 
-<!-- wp:heading {"level":3,"className":"wcgal-video-title","anchor":"erase-unha-vez-un-proxecto-open-source"} -->
-<h3 class="wp-block-heading wcgal-video-title" id="erase-unha-vez-un-proxecto-open-source"><a href="https://galicia.wordcamp.org/2026/session/erase-unha-vez-un-proxecto-open-source-un-conto-para-aprender-sobre-licenzas-comunidades-e-contribucions-gl/">Érase unha vez un proxecto Open Source</a></h3>
+<!-- wp:heading {"level":3,"className":"wcgal-video-title"} -->
+<h3 class="wp-block-heading wcgal-video-title"><a href="https://galicia.wordcamp.org/2026/session/erase-unha-vez-un-proxecto-open-source-un-conto-para-aprender-sobre-licenzas-comunidades-e-contribucions-gl/">Érase unha vez un proxecto Open Source</a></h3>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"className":"wcgal-video-speakers"} -->
@@ -307,13 +389,13 @@ https://wordpress.tv/2026/10/19/erase-unha-vez-un-proxecto-open-source/
 <!-- /wp:group --></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"className":"wcgal-video","layout":{"type":"default"}} -->
-<div class="wp-block-group wcgal-video"><!-- wp:paragraph {"className":"wcgal-video-meta"} -->
+<!-- wp:group {"anchor":"charla-hreflang","className":"wcgal-video","layout":{"type":"default"}} -->
+<div id="charla-hreflang" class="wp-block-group wcgal-video"><!-- wp:paragraph {"className":"wcgal-video-meta"} -->
 <p class="wcgal-video-meta">Sábado 17 · 13:10 · Salón de grados · Castelán</p>
 <!-- /wp:paragraph -->
 
-<!-- wp:heading {"level":3,"className":"wcgal-video-title","anchor":"tu-web-es-multilingue-pero-google-no-lo-entiende-las-claves"} -->
-<h3 class="wp-block-heading wcgal-video-title" id="tu-web-es-multilingue-pero-google-no-lo-entiende-las-claves"><a href="https://galicia.wordcamp.org/2026/session/a-tua-web-e-multilingue-pero-google-non-o-entende-as-claves-de-hreflang-en-wordpress/">A túa web é multilingüe pero Google non o entende? As claves de hreflang en WordPress</a></h3>
+<!-- wp:heading {"level":3,"className":"wcgal-video-title"} -->
+<h3 class="wp-block-heading wcgal-video-title"><a href="https://galicia.wordcamp.org/2026/session/a-tua-web-e-multilingue-pero-google-non-o-entende-as-claves-de-hreflang-en-wordpress/">A túa web é multilingüe pero Google non o entende? As claves de hreflang en WordPress</a></h3>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"className":"wcgal-video-speakers"} -->
@@ -337,13 +419,13 @@ https://wordpress.tv/2026/10/19/tu-web-es-multilingue-pero-google-no-lo-entiende
 <!-- /wp:group --></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"className":"wcgal-video","layout":{"type":"default"}} -->
-<div class="wp-block-group wcgal-video"><!-- wp:paragraph {"className":"wcgal-video-meta"} -->
+<!-- wp:group {"anchor":"charla-profesionales-ia","className":"wcgal-video","layout":{"type":"default"}} -->
+<div id="charla-profesionales-ia" class="wp-block-group wcgal-video"><!-- wp:paragraph {"className":"wcgal-video-meta"} -->
 <p class="wcgal-video-meta">Sábado 17 · 15:30 · Salón de actos · Castelán</p>
 <!-- /wp:paragraph -->
 
-<!-- wp:heading {"level":3,"className":"wcgal-video-title","anchor":"el-futuro-de-los-profesionales-con-la-ia"} -->
-<h3 class="wp-block-heading wcgal-video-title" id="el-futuro-de-los-profesionales-con-la-ia"><a href="https://galicia.wordcamp.org/2026/session/o-futuro-dos-profesionais-coa-ia-gl/">O futuro dos profesionais coa IA</a></h3>
+<!-- wp:heading {"level":3,"className":"wcgal-video-title"} -->
+<h3 class="wp-block-heading wcgal-video-title"><a href="https://galicia.wordcamp.org/2026/session/o-futuro-dos-profesionais-coa-ia-gl/">O futuro dos profesionais coa IA</a></h3>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"className":"wcgal-video-speakers"} -->
@@ -367,13 +449,13 @@ https://wordpress.tv/2026/10/19/el-futuro-de-los-profesionales-con-la-ia/
 <!-- /wp:group --></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"className":"wcgal-video","layout":{"type":"default"}} -->
-<div class="wp-block-group wcgal-video"><!-- wp:paragraph {"className":"wcgal-video-meta"} -->
+<!-- wp:group {"anchor":"charla-abilities","className":"wcgal-video","layout":{"type":"default"}} -->
+<div id="charla-abilities" class="wp-block-group wcgal-video"><!-- wp:paragraph {"className":"wcgal-video-meta"} -->
 <p class="wcgal-video-meta">Sábado 17 · 16:30 · Salón de actos · Inglés</p>
 <!-- /wp:paragraph -->
 
-<!-- wp:heading {"level":3,"className":"wcgal-video-title","anchor":"coding-the-future-a-developers-guide-to-registering-wordpres"} -->
-<h3 class="wp-block-heading wcgal-video-title" id="coding-the-future-a-developers-guide-to-registering-wordpres"><a href="https://galicia.wordcamp.org/2026/session/coding-the-future-a-developers-guide-to-registering-wordpress-abilities-gl/">Coding the Future: A Developer’s Guide to Registering WordPress Abilities</a></h3>
+<!-- wp:heading {"level":3,"className":"wcgal-video-title"} -->
+<h3 class="wp-block-heading wcgal-video-title"><a href="https://galicia.wordcamp.org/2026/session/coding-the-future-a-developers-guide-to-registering-wordpress-abilities-gl/">Coding the Future: A Developer’s Guide to Registering WordPress Abilities</a></h3>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"className":"wcgal-video-speakers"} -->
@@ -397,13 +479,13 @@ https://wordpress.tv/2026/10/19/coding-the-future-a-developers-guide-to-register
 <!-- /wp:group --></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"className":"wcgal-video","layout":{"type":"default"}} -->
-<div class="wp-block-group wcgal-video"><!-- wp:paragraph {"className":"wcgal-video-meta"} -->
+<!-- wp:group {"anchor":"charla-legales","className":"wcgal-video","layout":{"type":"default"}} -->
+<div id="charla-legales" class="wp-block-group wcgal-video"><!-- wp:paragraph {"className":"wcgal-video-meta"} -->
 <p class="wcgal-video-meta">Sábado 17 · 16:30 · Salón de grados · Castelán</p>
 <!-- /wp:paragraph -->
 
-<!-- wp:heading {"level":3,"className":"wcgal-video-title","anchor":"los-10-errores-legales-mas-comunes-en-las-webs-hechas-con-wo"} -->
-<h3 class="wp-block-heading wcgal-video-title" id="los-10-errores-legales-mas-comunes-en-las-webs-hechas-con-wo"><a href="https://galicia.wordcamp.org/2026/session/os-10-erros-legais-mais-comuns-en-sitios-web-creados-con-wordpress/">Os 10 erros legais máis comúns en sitios web creados con WordPress</a></h3>
+<!-- wp:heading {"level":3,"className":"wcgal-video-title"} -->
+<h3 class="wp-block-heading wcgal-video-title"><a href="https://galicia.wordcamp.org/2026/session/os-10-erros-legais-mais-comuns-en-sitios-web-creados-con-wordpress/">Os 10 erros legais máis comúns en sitios web creados con WordPress</a></h3>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"className":"wcgal-video-speakers"} -->
@@ -427,13 +509,13 @@ https://wordpress.tv/2026/10/19/los-10-errores-legales-mas-comunes-en-las-webs-h
 <!-- /wp:group --></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"className":"wcgal-video","layout":{"type":"default"}} -->
-<div class="wp-block-group wcgal-video"><!-- wp:paragraph {"className":"wcgal-video-meta"} -->
+<!-- wp:group {"anchor":"charla-despliegues","className":"wcgal-video","layout":{"type":"default"}} -->
+<div id="charla-despliegues" class="wp-block-group wcgal-video"><!-- wp:paragraph {"className":"wcgal-video-meta"} -->
 <p class="wcgal-video-meta">Sábado 17 · 17:30 · Salón de actos · Castelán</p>
 <!-- /wp:paragraph -->
 
-<!-- wp:heading {"level":3,"className":"wcgal-video-title","anchor":"despliegues-agiles-de-wordpress-con-ia"} -->
-<h3 class="wp-block-heading wcgal-video-title" id="despliegues-agiles-de-wordpress-con-ia"><a href="https://galicia.wordcamp.org/2026/session/implementacions-axiles-de-wordpress-con-ia/">Implementacións áxiles de WordPress con IA</a></h3>
+<!-- wp:heading {"level":3,"className":"wcgal-video-title"} -->
+<h3 class="wp-block-heading wcgal-video-title"><a href="https://galicia.wordcamp.org/2026/session/implementacions-axiles-de-wordpress-con-ia/">Implementacións áxiles de WordPress con IA</a></h3>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"className":"wcgal-video-speakers"} -->
@@ -457,13 +539,13 @@ https://wordpress.tv/2026/10/19/despliegues-agiles-de-wordpress-con-ia/
 <!-- /wp:group --></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"className":"wcgal-video","layout":{"type":"default"}} -->
-<div class="wp-block-group wcgal-video"><!-- wp:paragraph {"className":"wcgal-video-meta"} -->
+<!-- wp:group {"anchor":"charla-futuro-ia","className":"wcgal-video","layout":{"type":"default"}} -->
+<div id="charla-futuro-ia" class="wp-block-group wcgal-video"><!-- wp:paragraph {"className":"wcgal-video-meta"} -->
 <p class="wcgal-video-meta">Sábado 17 · 17:30 · Salón de grados · Castelán</p>
 <!-- /wp:paragraph -->
 
-<!-- wp:heading {"level":3,"className":"wcgal-video-title","anchor":"el-futuro-de-la-ia-en-wordpress-orquestando-la-interactivity"} -->
-<h3 class="wp-block-heading wcgal-video-title" id="el-futuro-de-la-ia-en-wordpress-orquestando-la-interactivity"><a href="https://galicia.wordcamp.org/2026/session/o-futuro-da-ia-en-wordpress-orquestrando-a-interactivity-api-block-bindings-e-llms/">O futuro da IA en WordPress: Orquestrando a Interactivity API, Block Bindings e LLMs</a></h3>
+<!-- wp:heading {"level":3,"className":"wcgal-video-title"} -->
+<h3 class="wp-block-heading wcgal-video-title"><a href="https://galicia.wordcamp.org/2026/session/o-futuro-da-ia-en-wordpress-orquestrando-a-interactivity-api-block-bindings-e-llms/">O futuro da IA en WordPress: Orquestrando a Interactivity API, Block Bindings e LLMs</a></h3>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"className":"wcgal-video-speakers"} -->
@@ -487,13 +569,13 @@ https://wordpress.tv/2026/10/19/el-futuro-de-la-ia-en-wordpress-orquestando-la-i
 <!-- /wp:group --></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"className":"wcgal-video","layout":{"type":"default"}} -->
-<div class="wp-block-group wcgal-video"><!-- wp:paragraph {"className":"wcgal-video-meta"} -->
+<!-- wp:group {"anchor":"charla-fomo-jomo","className":"wcgal-video","layout":{"type":"default"}} -->
+<div id="charla-fomo-jomo" class="wp-block-group wcgal-video"><!-- wp:paragraph {"className":"wcgal-video-meta"} -->
 <p class="wcgal-video-meta">Sábado 17 · 18:00 · Castelán</p>
 <!-- /wp:paragraph -->
 
-<!-- wp:heading {"level":3,"className":"wcgal-video-title","anchor":"fomo-jomo-se-nos-esta-yendo-la-olla"} -->
-<h3 class="wp-block-heading wcgal-video-title" id="fomo-jomo-se-nos-esta-yendo-la-olla"><a href="https://galicia.wordcamp.org/2026/session/fomo-jomo-desconferencia-volvendo-tolos/">FOMO / JOMO: desconferencia volvendo tolos?</a></h3>
+<!-- wp:heading {"level":3,"className":"wcgal-video-title"} -->
+<h3 class="wp-block-heading wcgal-video-title"><a href="https://galicia.wordcamp.org/2026/session/fomo-jomo-desconferencia-volvendo-tolos/">FOMO / JOMO: desconferencia volvendo tolos?</a></h3>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"className":"wcgal-video-speakers"} -->
@@ -517,13 +599,13 @@ https://wordpress.tv/2026/10/19/fomo-jomo-se-nos-esta-yendo-la-olla/
 <!-- /wp:group --></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"className":"wcgal-video","layout":{"type":"default"}} -->
-<div class="wp-block-group wcgal-video"><!-- wp:paragraph {"className":"wcgal-video-meta"} -->
+<!-- wp:group {"anchor":"charla-cierre","className":"wcgal-video","layout":{"type":"default"}} -->
+<div id="charla-cierre" class="wp-block-group wcgal-video"><!-- wp:paragraph {"className":"wcgal-video-meta"} -->
 <p class="wcgal-video-meta">Sábado 17 · 18:30</p>
 <!-- /wp:paragraph -->
 
-<!-- wp:heading {"level":3,"className":"wcgal-video-title","anchor":"cierre-wordcamp-galicia-2026"} -->
-<h3 class="wp-block-heading wcgal-video-title" id="cierre-wordcamp-galicia-2026"><a href="https://galicia.wordcamp.org/2026/session/peche/">Peche da WordCamp Galicia 2026</a></h3>
+<!-- wp:heading {"level":3,"className":"wcgal-video-title"} -->
+<h3 class="wp-block-heading wcgal-video-title"><a href="https://galicia.wordcamp.org/2026/session/peche/">Peche da WordCamp Galicia 2026</a></h3>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"className":"wcgal-video-speakers"} -->
@@ -547,17 +629,13 @@ https://wordpress.tv/2026/10/19/cierre-wordcamp-galicia-2026/
 <!-- /wp:group --></div>
 <!-- /wp:group -->
 
-<!-- wp:heading {"className":"wcgal-videos-day"} -->
-<h2 class="wp-block-heading wcgal-videos-day">Domingo 18 de outubro</h2>
-<!-- /wp:heading -->
-
-<!-- wp:group {"className":"wcgal-video","layout":{"type":"default"}} -->
-<div class="wp-block-group wcgal-video"><!-- wp:paragraph {"className":"wcgal-video-meta"} -->
+<!-- wp:group {"anchor":"charla-comunidades","className":"wcgal-video","layout":{"type":"default"}} -->
+<div id="charla-comunidades" class="wp-block-group wcgal-video"><!-- wp:paragraph {"className":"wcgal-video-meta"} -->
 <p class="wcgal-video-meta">Domingo 18 · 10:30 · Sala do contribuidor · Castelán</p>
 <!-- /wp:paragraph -->
 
-<!-- wp:heading {"level":3,"className":"wcgal-video-title","anchor":"mesa-redonda-comunidades"} -->
-<h3 class="wp-block-heading wcgal-video-title" id="mesa-redonda-comunidades"><a href="https://galicia.wordcamp.org/2026/session/mesa-redonda-comunidades-2/">Mesa redonda Comunidades</a></h3>
+<!-- wp:heading {"level":3,"className":"wcgal-video-title"} -->
+<h3 class="wp-block-heading wcgal-video-title"><a href="https://galicia.wordcamp.org/2026/session/mesa-redonda-comunidades-2/">Mesa redonda Comunidades</a></h3>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"className":"wcgal-video-speakers"} -->
@@ -577,6 +655,8 @@ https://wordpress.tv/2026/10/19/mesa-redonda-comunidades/
 
 <!-- wp:group {"className":"wcgal-reels-list","layout":{"type":"default"}} -->
 <div class="wp-block-group wcgal-reels-list"></div>
+<!-- /wp:group --></div>
+<!-- /wp:group --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --></div>
