@@ -22,7 +22,7 @@ Home_ES), con las plantillas `page-gl` y `page-es`.
 
 A la derecha hay una lista de miniaturas con scroll propio (`wcgal-videos-nav`); en tableta y
 móvil pasa a ser una fila horizontal encima del vídeo. Al pulsar una miniatura se ve esa charla
-en grande con sus reels. Sin elegir ninguna, se ve la primera.
+en grande con sus reels. Sin elegir ninguna, se ve la primera. En el editor se ven todas seguidas.
 
 - La miniatura de cada charla lleva el ancla corta (`rss`) y enlaza a `?charla=rss#rss`. La
   tarjeta de la charla lleva el ancla `charla-rss`.

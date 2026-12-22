@@ -968,6 +968,11 @@ li.wcb_organizer:nth-of-type(even) .mask-organizer img {
 	display: block;
 }
 
+/* En el editor de WordPress se ven todas las charlas, para poder añadir reels */
+.wcgal-video.block-editor-block-list__block {
+	display: block !important;
+}
+
 /* Lista lateral de miniaturas */
 .wcgal-videos-nav {
 	grid-column: 2;
