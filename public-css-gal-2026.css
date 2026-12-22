@@ -1069,7 +1069,7 @@ li.wcb_organizer:nth-of-type(even) .mask-organizer img {
 }
 
 .wcgal-videos-nav-list > .wp-block-image:last-child {
-	scroll-margin-top: 480px;
+	scroll-margin-top: 400px;
 }
 
 .wcgal-video {
