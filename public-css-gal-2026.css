@@ -905,16 +905,15 @@ li.wcb_organizer:nth-of-type(even) .mask-organizer img {
 }
 
 /* ==========================================================================
-   Página de vídeos (WordPress.tv) con reels por charla
+   Página de vídeos (WordPress.tv) con carrusel de reels
    Marcado: videos-blocks-gl.txt / videos-blocks-es.txt
    - .wcgal-videos        envoltorio ancho de la página
    - .wcgal-videos-stage  rejilla: charla elegida + lista lateral
    - .wcgal-videos-nav    lista lateral de miniaturas, con scroll propio
    - .wcgal-videos-main   todas las charlas; solo se ve la elegida
    - .wcgal-video         tarjeta de una charla (vídeo principal)
-   - .wcgal-reels         bloque de reels; se oculta solo mientras está vacío
+   - .wcgal-reels         franja a ancho completo con todos los reels; oculta si está vacía
    - .wcgal-reels-list    fila de reels con scroll lateral
-   - .wcgal-reels--3x4    (opcional, en .wcgal-reels-list) reels 3:4 en vez de 9:16
    ========================================================================== */
 
 .wcgal-videos-stage {
@@ -968,7 +967,7 @@ li.wcb_organizer:nth-of-type(even) .mask-organizer img {
 	display: block;
 }
 
-/* En el editor de WordPress se ven todas las charlas, para poder añadir reels */
+/* En el editor de WordPress se ven todas las charlas, para poder editarlas */
 .wcgal-video.block-editor-block-list__block {
 	display: block !important;
 }
@@ -1148,53 +1147,62 @@ li.wcb_organizer:nth-of-type(even) .mask-organizer img {
 	height: 100%;
 }
 
-/* Reels: el bloque no se ve hasta que tenga al menos un vídeo */
+/* Carrusel de reels, a ancho completo debajo de los vídeos.
+   No se ve hasta que tenga al menos un reel. */
 .wcgal-reels:not(:has(.wcgal-reels-list > *)) {
 	display: none;
 }
 
 .wcgal-reels {
-	margin-top: 24px !important;
+	margin-top: 48px !important;
+	padding: 40px 0 28px;
+	background: var(--wp--preset--color--accent-4);
+	color: var(--wp--preset--color--base-2);
 }
 
-.wcgal-reels > * {
-	margin-top: 0 !important;
+/* El título y el primer reel se alinean con el contenido ancho (1142px) y la
+   fila llega hasta los dos bordes de la pantalla. */
+.wcgal-reels-title {
+	margin: 0 0 20px !important;
+	padding: 0 max(8%, calc((100% - 1142px) / 2));
+	color: inherit;
+	line-height: 1.2;
 }
 
-.wcgal-reels-label {
-	margin-bottom: 10px !important;
-	color: var(--wp--preset--color--accent-4);
-	font-weight: 700;
-}
-
-/* Fila de reels: caben 4 por vista; con 5 o más se asoma el siguiente
-   y la fila se desplaza en horizontal.
-   Ancho de columna = (100% - huecos) / reels visibles.
+/* Caben 4 reels en 1142px: (1142 - 3 huecos de 20) / 4 = 270.
    Sin variables CSS propias ni scroll-snap-type/scrollbar-*: el saneador
    de CSS de WordCamp las elimina. */
 .wcgal-reels-list {
 	display: grid !important;
 	grid-auto-flow: column;
-	grid-template-columns: none !important;
-	grid-auto-columns: calc((100% - 48px) / 4);
-	gap: 16px !important;
+	grid-auto-columns: 270px;
+	justify-content: start;
+	gap: 20px !important;
+	margin: 0 !important;
+	padding: 4px max(8%, calc((100% - 1142px) / 2)) 16px;
 	overflow-x: auto;
 	overscroll-behavior-x: contain;
-	padding-bottom: 12px;
-}
-
-.wcgal-reels-list:has(> :nth-child(5)) {
-	grid-auto-columns: calc((100% - 54.4px) / 4.4);
 }
 
 .wcgal-reels-list:focus-visible {
-	outline: 2px solid var(--wp--preset--color--accent-4);
-	outline-offset: 4px;
+	outline: 3px solid var(--wp--preset--color--custom-yellow);
+	outline-offset: -3px;
 }
 
 .wcgal-reels-list > * {
 	min-width: 0;
 	margin: 0 !important;
+}
+
+/* Reels subidos a la mediateca (bloque Vídeo) */
+.wcgal-reels-list .wp-block-video video {
+	display: block;
+	width: 100%;
+	height: auto;
+	aspect-ratio: 9 / 16;
+	object-fit: cover;
+	border-radius: 10px 5px;
+	background: var(--wp--preset--color--contrast);
 }
 
 /* Reels incrustados (VideoPress, WordPress.tv, YouTube Shorts…) */
@@ -1203,7 +1211,7 @@ li.wcb_organizer:nth-of-type(even) .mask-organizer img {
 	aspect-ratio: 9 / 16;
 	border-radius: 10px 5px;
 	overflow: hidden;
-	background: var(--wp--preset--color--accent-4);
+	background: var(--wp--preset--color--contrast);
 }
 
 .wcgal-reels-list .wp-block-embed__wrapper::before {
@@ -1217,34 +1225,27 @@ li.wcb_organizer:nth-of-type(even) .mask-organizer img {
 	height: 100%;
 }
 
-/* Reels subidos a la mediateca (bloque Vídeo) */
-.wcgal-reels-list .wp-block-video video {
-	display: block;
-	width: 100%;
-	height: auto;
-	aspect-ratio: 9 / 16;
-	object-fit: cover;
-	border-radius: 10px 5px;
-	background: var(--wp--preset--color--accent-4);
-}
-
-/* Variante para reels 3:4 */
-.wcgal-reels--3x4 .wp-block-embed__wrapper,
-.wcgal-reels--3x4 .wp-block-video video {
-	aspect-ratio: 3 / 4;
-}
-
 .wcgal-reels-list figcaption {
-	margin: 8px 0 0;
+	margin: 10px 0 0 !important;
+	color: inherit;
 	font-size: 0.875rem;
-	line-height: 1.35;
+	line-height: 1.4;
 	text-align: start;
-	color: var(--wp--preset--color--contrast);
 }
 
 .wcgal-reels-list figcaption strong {
 	display: block;
-	color: var(--wp--preset--color--accent-4);
+	font-size: 1rem;
+}
+
+.wcgal-reels-list figcaption a {
+	color: var(--wp--preset--color--custom-yellow);
+	text-underline-offset: 3px;
+}
+
+.wcgal-reels-list figcaption a:focus-visible {
+	outline: 2px solid var(--wp--preset--color--custom-yellow);
+	outline-offset: 2px;
 }
 
 /* Deja a la vista el título de la lista y el borde de la ficha */
@@ -1284,27 +1285,13 @@ li.wcb_organizer:nth-of-type(even) .mask-organizer img {
 	}
 }
 
-@media screen and (max-width: 781px) {
-	.wcgal-reels-list {
-		grid-auto-columns: calc((100% - 32px) / 3);
-	}
-
-	.wcgal-reels-list:has(> :nth-child(4)) {
-		grid-auto-columns: calc((100% - 38.4px) / 3.4);
-	}
-}
-
 @media screen and (max-width: 600px) {
 	.wcgal-video {
 		box-shadow: 4px 4px 0 0 var(--wp--preset--color--accent-3);
 	}
 
 	.wcgal-reels-list {
-		grid-auto-columns: calc((100% - 12px) / 2);
-		gap: 12px !important;
-	}
-
-	.wcgal-reels-list:has(> :nth-child(3)) {
-		grid-auto-columns: calc((100% - 16.8px) / 2.4);
+		grid-auto-columns: 230px;
+		gap: 14px !important;
 	}
 }

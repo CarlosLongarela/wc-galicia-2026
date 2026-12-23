@@ -1,6 +1,6 @@
 <!-- wp:group {"align":"wide","className":"wcgal-videos","layout":{"type":"default"}} -->
 <div class="wp-block-group alignwide wcgal-videos"><!-- wp:paragraph {"className":"wcgal-videos-intro"} -->
-<p class="wcgal-videos-intro">Todas as charlas da WordCamp Galicia 2026 gravadas por WordPress.tv, na orde do programa. Escolle unha na lista para vela cos seus reels.</p>
+<p class="wcgal-videos-intro">Todas as charlas da WordCamp Galicia 2026 gravadas por WordPress.tv, na orde do programa. Escolle unha na lista para vela en grande.</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:group {"className":"wcgal-videos-stage","layout":{"type":"default"}} -->
@@ -106,17 +106,7 @@
 <figure class="wp-block-embed is-type-video is-provider-wordpress-tv-embed wp-block-embed-wordpress-tv-embed wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
 https://wordpress.tv/2026/10/19/apertura-wordcamp-galicia-2026/
 </div></figure>
-<!-- /wp:embed -->
-
-<!-- wp:group {"className":"wcgal-reels","layout":{"type":"default"}} -->
-<div class="wp-block-group wcgal-reels"><!-- wp:paragraph {"className":"wcgal-reels-label"} -->
-<p class="wcgal-reels-label">Reels da charla</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:group {"className":"wcgal-reels-list","layout":{"type":"default"}} -->
-<div class="wp-block-group wcgal-reels-list"></div>
-<!-- /wp:group --></div>
-<!-- /wp:group --></div>
+<!-- /wp:embed --></div>
 <!-- /wp:group -->
 
 <!-- wp:group {"anchor":"charla-browser-agent","className":"wcgal-video","layout":{"type":"default"}} -->
@@ -136,17 +126,7 @@ https://wordpress.tv/2026/10/19/apertura-wordcamp-galicia-2026/
 <figure class="wp-block-embed is-type-video is-provider-wordpress-tv-embed wp-block-embed-wordpress-tv-embed wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
 https://wordpress.tv/2026/10/19/the-browser-is-the-agent-running-local-autonomous-ai-in-wordpress/
 </div></figure>
-<!-- /wp:embed -->
-
-<!-- wp:group {"className":"wcgal-reels","layout":{"type":"default"}} -->
-<div class="wp-block-group wcgal-reels"><!-- wp:paragraph {"className":"wcgal-reels-label"} -->
-<p class="wcgal-reels-label">Reels da charla</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:group {"className":"wcgal-reels-list","layout":{"type":"default"}} -->
-<div class="wp-block-group wcgal-reels-list"></div>
-<!-- /wp:group --></div>
-<!-- /wp:group --></div>
+<!-- /wp:embed --></div>
 <!-- /wp:group -->
 
 <!-- wp:group {"anchor":"charla-disenar-ia","className":"wcgal-video","layout":{"type":"default"}} -->
@@ -166,17 +146,7 @@ https://wordpress.tv/2026/10/19/the-browser-is-the-agent-running-local-autonomou
 <figure class="wp-block-embed is-type-video is-provider-wordpress-tv-embed wp-block-embed-wordpress-tv-embed wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
 https://wordpress.tv/2026/10/19/disenar-mejor-en-wordpress-con-ayuda-de-ia/
 </div></figure>
-<!-- /wp:embed -->
-
-<!-- wp:group {"className":"wcgal-reels","layout":{"type":"default"}} -->
-<div class="wp-block-group wcgal-reels"><!-- wp:paragraph {"className":"wcgal-reels-label"} -->
-<p class="wcgal-reels-label">Reels da charla</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:group {"className":"wcgal-reels-list","layout":{"type":"default"}} -->
-<div class="wp-block-group wcgal-reels-list"></div>
-<!-- /wp:group --></div>
-<!-- /wp:group --></div>
+<!-- /wp:embed --></div>
 <!-- /wp:group -->
 
 <!-- wp:group {"anchor":"charla-houston","className":"wcgal-video","layout":{"type":"default"}} -->
@@ -196,17 +166,7 @@ https://wordpress.tv/2026/10/19/disenar-mejor-en-wordpress-con-ayuda-de-ia/
 <figure class="wp-block-embed is-type-video is-provider-wordpress-tv-embed wp-block-embed-wordpress-tv-embed wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
 https://wordpress.tv/2026/10/19/houston-temos-un-pedido-a-odisea-de-internacionalizar-o-teu-woocommerce/
 </div></figure>
-<!-- /wp:embed -->
-
-<!-- wp:group {"className":"wcgal-reels","layout":{"type":"default"}} -->
-<div class="wp-block-group wcgal-reels"><!-- wp:paragraph {"className":"wcgal-reels-label"} -->
-<p class="wcgal-reels-label">Reels da charla</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:group {"className":"wcgal-reels-list","layout":{"type":"default"}} -->
-<div class="wp-block-group wcgal-reels-list"></div>
-<!-- /wp:group --></div>
-<!-- /wp:group --></div>
+<!-- /wp:embed --></div>
 <!-- /wp:group -->
 
 <!-- wp:group {"anchor":"charla-comezar-wp","className":"wcgal-video","layout":{"type":"default"}} -->
@@ -226,17 +186,7 @@ https://wordpress.tv/2026/10/19/houston-temos-un-pedido-a-odisea-de-internaciona
 <figure class="wp-block-embed is-type-video is-provider-wordpress-tv-embed wp-block-embed-wordpress-tv-embed wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
 https://wordpress.tv/2026/10/19/que-deberia-conecer-para-comezar-en-wp/
 </div></figure>
-<!-- /wp:embed -->
-
-<!-- wp:group {"className":"wcgal-reels","layout":{"type":"default"}} -->
-<div class="wp-block-group wcgal-reels"><!-- wp:paragraph {"className":"wcgal-reels-label"} -->
-<p class="wcgal-reels-label">Reels da charla</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:group {"className":"wcgal-reels-list","layout":{"type":"default"}} -->
-<div class="wp-block-group wcgal-reels-list"></div>
-<!-- /wp:group --></div>
-<!-- /wp:group --></div>
+<!-- /wp:embed --></div>
 <!-- /wp:group -->
 
 <!-- wp:group {"anchor":"charla-expectativas","className":"wcgal-video","layout":{"type":"default"}} -->
@@ -256,17 +206,7 @@ https://wordpress.tv/2026/10/19/que-deberia-conecer-para-comezar-en-wp/
 <figure class="wp-block-embed is-type-video is-provider-wordpress-tv-embed wp-block-embed-wordpress-tv-embed wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
 https://wordpress.tv/2026/10/19/expectativas-vs-realidad-como-con-shein-pero-ahora-hablando-de-tu-proyecto/
 </div></figure>
-<!-- /wp:embed -->
-
-<!-- wp:group {"className":"wcgal-reels","layout":{"type":"default"}} -->
-<div class="wp-block-group wcgal-reels"><!-- wp:paragraph {"className":"wcgal-reels-label"} -->
-<p class="wcgal-reels-label">Reels da charla</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:group {"className":"wcgal-reels-list","layout":{"type":"default"}} -->
-<div class="wp-block-group wcgal-reels-list"></div>
-<!-- /wp:group --></div>
-<!-- /wp:group --></div>
+<!-- /wp:embed --></div>
 <!-- /wp:group -->
 
 <!-- wp:group {"anchor":"charla-rss","className":"wcgal-video","layout":{"type":"default"}} -->
@@ -286,17 +226,7 @@ https://wordpress.tv/2026/10/19/expectativas-vs-realidad-como-con-shein-pero-aho
 <figure class="wp-block-embed is-type-video is-provider-wordpress-tv-embed wp-block-embed-wordpress-tv-embed wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
 https://wordpress.tv/2026/10/19/o-rss-esta-de-volta-ponte-ao-dia-cos-feeds-de-wordpress/
 </div></figure>
-<!-- /wp:embed -->
-
-<!-- wp:group {"className":"wcgal-reels","layout":{"type":"default"}} -->
-<div class="wp-block-group wcgal-reels"><!-- wp:paragraph {"className":"wcgal-reels-label"} -->
-<p class="wcgal-reels-label">Reels da charla</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:group {"className":"wcgal-reels-list","layout":{"type":"default"}} -->
-<div class="wp-block-group wcgal-reels-list"></div>
-<!-- /wp:group --></div>
-<!-- /wp:group --></div>
+<!-- /wp:embed --></div>
 <!-- /wp:group -->
 
 <!-- wp:group {"anchor":"charla-checkout","className":"wcgal-video","layout":{"type":"default"}} -->
@@ -316,17 +246,7 @@ https://wordpress.tv/2026/10/19/o-rss-esta-de-volta-ponte-ao-dia-cos-feeds-de-wo
 <figure class="wp-block-embed is-type-video is-provider-wordpress-tv-embed wp-block-embed-wordpress-tv-embed wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
 https://wordpress.tv/2026/10/19/optimizar-el-checkout-de-woocommerce-segun-el-tipo-de-negocio/
 </div></figure>
-<!-- /wp:embed -->
-
-<!-- wp:group {"className":"wcgal-reels","layout":{"type":"default"}} -->
-<div class="wp-block-group wcgal-reels"><!-- wp:paragraph {"className":"wcgal-reels-label"} -->
-<p class="wcgal-reels-label">Reels da charla</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:group {"className":"wcgal-reels-list","layout":{"type":"default"}} -->
-<div class="wp-block-group wcgal-reels-list"></div>
-<!-- /wp:group --></div>
-<!-- /wp:group --></div>
+<!-- /wp:embed --></div>
 <!-- /wp:group -->
 
 <!-- wp:group {"anchor":"charla-accesibilidad","className":"wcgal-video","layout":{"type":"default"}} -->
@@ -346,17 +266,7 @@ https://wordpress.tv/2026/10/19/optimizar-el-checkout-de-woocommerce-segun-el-ti
 <figure class="wp-block-embed is-type-video is-provider-wordpress-tv-embed wp-block-embed-wordpress-tv-embed wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
 https://wordpress.tv/2026/10/19/wordpress-para-todos-demostrando-la-importancia-de-la-accesibilidad-web/
 </div></figure>
-<!-- /wp:embed -->
-
-<!-- wp:group {"className":"wcgal-reels","layout":{"type":"default"}} -->
-<div class="wp-block-group wcgal-reels"><!-- wp:paragraph {"className":"wcgal-reels-label"} -->
-<p class="wcgal-reels-label">Reels da charla</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:group {"className":"wcgal-reels-list","layout":{"type":"default"}} -->
-<div class="wp-block-group wcgal-reels-list"></div>
-<!-- /wp:group --></div>
-<!-- /wp:group --></div>
+<!-- /wp:embed --></div>
 <!-- /wp:group -->
 
 <!-- wp:group {"anchor":"charla-open-source","className":"wcgal-video","layout":{"type":"default"}} -->
@@ -376,17 +286,7 @@ https://wordpress.tv/2026/10/19/wordpress-para-todos-demostrando-la-importancia-
 <figure class="wp-block-embed is-type-video is-provider-wordpress-tv-embed wp-block-embed-wordpress-tv-embed wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
 https://wordpress.tv/2026/10/19/erase-unha-vez-un-proxecto-open-source/
 </div></figure>
-<!-- /wp:embed -->
-
-<!-- wp:group {"className":"wcgal-reels","layout":{"type":"default"}} -->
-<div class="wp-block-group wcgal-reels"><!-- wp:paragraph {"className":"wcgal-reels-label"} -->
-<p class="wcgal-reels-label">Reels da charla</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:group {"className":"wcgal-reels-list","layout":{"type":"default"}} -->
-<div class="wp-block-group wcgal-reels-list"></div>
-<!-- /wp:group --></div>
-<!-- /wp:group --></div>
+<!-- /wp:embed --></div>
 <!-- /wp:group -->
 
 <!-- wp:group {"anchor":"charla-hreflang","className":"wcgal-video","layout":{"type":"default"}} -->
@@ -406,17 +306,7 @@ https://wordpress.tv/2026/10/19/erase-unha-vez-un-proxecto-open-source/
 <figure class="wp-block-embed is-type-video is-provider-wordpress-tv-embed wp-block-embed-wordpress-tv-embed wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
 https://wordpress.tv/2026/10/19/tu-web-es-multilingue-pero-google-no-lo-entiende-las-claves-de-hreflang-en-wordpress/
 </div></figure>
-<!-- /wp:embed -->
-
-<!-- wp:group {"className":"wcgal-reels","layout":{"type":"default"}} -->
-<div class="wp-block-group wcgal-reels"><!-- wp:paragraph {"className":"wcgal-reels-label"} -->
-<p class="wcgal-reels-label">Reels da charla</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:group {"className":"wcgal-reels-list","layout":{"type":"default"}} -->
-<div class="wp-block-group wcgal-reels-list"></div>
-<!-- /wp:group --></div>
-<!-- /wp:group --></div>
+<!-- /wp:embed --></div>
 <!-- /wp:group -->
 
 <!-- wp:group {"anchor":"charla-profesionales-ia","className":"wcgal-video","layout":{"type":"default"}} -->
@@ -436,17 +326,7 @@ https://wordpress.tv/2026/10/19/tu-web-es-multilingue-pero-google-no-lo-entiende
 <figure class="wp-block-embed is-type-video is-provider-wordpress-tv-embed wp-block-embed-wordpress-tv-embed wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
 https://wordpress.tv/2026/10/19/el-futuro-de-los-profesionales-con-la-ia/
 </div></figure>
-<!-- /wp:embed -->
-
-<!-- wp:group {"className":"wcgal-reels","layout":{"type":"default"}} -->
-<div class="wp-block-group wcgal-reels"><!-- wp:paragraph {"className":"wcgal-reels-label"} -->
-<p class="wcgal-reels-label">Reels da charla</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:group {"className":"wcgal-reels-list","layout":{"type":"default"}} -->
-<div class="wp-block-group wcgal-reels-list"></div>
-<!-- /wp:group --></div>
-<!-- /wp:group --></div>
+<!-- /wp:embed --></div>
 <!-- /wp:group -->
 
 <!-- wp:group {"anchor":"charla-abilities","className":"wcgal-video","layout":{"type":"default"}} -->
@@ -466,17 +346,7 @@ https://wordpress.tv/2026/10/19/el-futuro-de-los-profesionales-con-la-ia/
 <figure class="wp-block-embed is-type-video is-provider-wordpress-tv-embed wp-block-embed-wordpress-tv-embed wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
 https://wordpress.tv/2026/10/19/coding-the-future-a-developers-guide-to-registering-wordpress-abilities/
 </div></figure>
-<!-- /wp:embed -->
-
-<!-- wp:group {"className":"wcgal-reels","layout":{"type":"default"}} -->
-<div class="wp-block-group wcgal-reels"><!-- wp:paragraph {"className":"wcgal-reels-label"} -->
-<p class="wcgal-reels-label">Reels da charla</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:group {"className":"wcgal-reels-list","layout":{"type":"default"}} -->
-<div class="wp-block-group wcgal-reels-list"></div>
-<!-- /wp:group --></div>
-<!-- /wp:group --></div>
+<!-- /wp:embed --></div>
 <!-- /wp:group -->
 
 <!-- wp:group {"anchor":"charla-legales","className":"wcgal-video","layout":{"type":"default"}} -->
@@ -496,17 +366,7 @@ https://wordpress.tv/2026/10/19/coding-the-future-a-developers-guide-to-register
 <figure class="wp-block-embed is-type-video is-provider-wordpress-tv-embed wp-block-embed-wordpress-tv-embed wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
 https://wordpress.tv/2026/10/19/los-10-errores-legales-mas-comunes-en-las-webs-hechas-con-wordpress/
 </div></figure>
-<!-- /wp:embed -->
-
-<!-- wp:group {"className":"wcgal-reels","layout":{"type":"default"}} -->
-<div class="wp-block-group wcgal-reels"><!-- wp:paragraph {"className":"wcgal-reels-label"} -->
-<p class="wcgal-reels-label">Reels da charla</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:group {"className":"wcgal-reels-list","layout":{"type":"default"}} -->
-<div class="wp-block-group wcgal-reels-list"></div>
-<!-- /wp:group --></div>
-<!-- /wp:group --></div>
+<!-- /wp:embed --></div>
 <!-- /wp:group -->
 
 <!-- wp:group {"anchor":"charla-despliegues","className":"wcgal-video","layout":{"type":"default"}} -->
@@ -526,17 +386,7 @@ https://wordpress.tv/2026/10/19/los-10-errores-legales-mas-comunes-en-las-webs-h
 <figure class="wp-block-embed is-type-video is-provider-wordpress-tv-embed wp-block-embed-wordpress-tv-embed wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
 https://wordpress.tv/2026/10/19/despliegues-agiles-de-wordpress-con-ia/
 </div></figure>
-<!-- /wp:embed -->
-
-<!-- wp:group {"className":"wcgal-reels","layout":{"type":"default"}} -->
-<div class="wp-block-group wcgal-reels"><!-- wp:paragraph {"className":"wcgal-reels-label"} -->
-<p class="wcgal-reels-label">Reels da charla</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:group {"className":"wcgal-reels-list","layout":{"type":"default"}} -->
-<div class="wp-block-group wcgal-reels-list"></div>
-<!-- /wp:group --></div>
-<!-- /wp:group --></div>
+<!-- /wp:embed --></div>
 <!-- /wp:group -->
 
 <!-- wp:group {"anchor":"charla-futuro-ia","className":"wcgal-video","layout":{"type":"default"}} -->
@@ -556,17 +406,7 @@ https://wordpress.tv/2026/10/19/despliegues-agiles-de-wordpress-con-ia/
 <figure class="wp-block-embed is-type-video is-provider-wordpress-tv-embed wp-block-embed-wordpress-tv-embed wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
 https://wordpress.tv/2026/10/19/el-futuro-de-la-ia-en-wordpress-orquestando-la-interactivity-api-block-bindings-y-llms/
 </div></figure>
-<!-- /wp:embed -->
-
-<!-- wp:group {"className":"wcgal-reels","layout":{"type":"default"}} -->
-<div class="wp-block-group wcgal-reels"><!-- wp:paragraph {"className":"wcgal-reels-label"} -->
-<p class="wcgal-reels-label">Reels da charla</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:group {"className":"wcgal-reels-list","layout":{"type":"default"}} -->
-<div class="wp-block-group wcgal-reels-list"></div>
-<!-- /wp:group --></div>
-<!-- /wp:group --></div>
+<!-- /wp:embed --></div>
 <!-- /wp:group -->
 
 <!-- wp:group {"anchor":"charla-fomo-jomo","className":"wcgal-video","layout":{"type":"default"}} -->
@@ -586,17 +426,7 @@ https://wordpress.tv/2026/10/19/el-futuro-de-la-ia-en-wordpress-orquestando-la-i
 <figure class="wp-block-embed is-type-video is-provider-wordpress-tv-embed wp-block-embed-wordpress-tv-embed wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
 https://wordpress.tv/2026/10/19/fomo-jomo-se-nos-esta-yendo-la-olla/
 </div></figure>
-<!-- /wp:embed -->
-
-<!-- wp:group {"className":"wcgal-reels","layout":{"type":"default"}} -->
-<div class="wp-block-group wcgal-reels"><!-- wp:paragraph {"className":"wcgal-reels-label"} -->
-<p class="wcgal-reels-label">Reels da charla</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:group {"className":"wcgal-reels-list","layout":{"type":"default"}} -->
-<div class="wp-block-group wcgal-reels-list"></div>
-<!-- /wp:group --></div>
-<!-- /wp:group --></div>
+<!-- /wp:embed --></div>
 <!-- /wp:group -->
 
 <!-- wp:group {"anchor":"charla-cierre","className":"wcgal-video","layout":{"type":"default"}} -->
@@ -616,17 +446,7 @@ https://wordpress.tv/2026/10/19/fomo-jomo-se-nos-esta-yendo-la-olla/
 <figure class="wp-block-embed is-type-video is-provider-wordpress-tv-embed wp-block-embed-wordpress-tv-embed wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
 https://wordpress.tv/2026/10/19/cierre-wordcamp-galicia-2026/
 </div></figure>
-<!-- /wp:embed -->
-
-<!-- wp:group {"className":"wcgal-reels","layout":{"type":"default"}} -->
-<div class="wp-block-group wcgal-reels"><!-- wp:paragraph {"className":"wcgal-reels-label"} -->
-<p class="wcgal-reels-label">Reels da charla</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:group {"className":"wcgal-reels-list","layout":{"type":"default"}} -->
-<div class="wp-block-group wcgal-reels-list"></div>
-<!-- /wp:group --></div>
-<!-- /wp:group --></div>
+<!-- /wp:embed --></div>
 <!-- /wp:group -->
 
 <!-- wp:group {"anchor":"charla-comunidades","className":"wcgal-video","layout":{"type":"default"}} -->
@@ -646,18 +466,32 @@ https://wordpress.tv/2026/10/19/cierre-wordcamp-galicia-2026/
 <figure class="wp-block-embed is-type-video is-provider-wordpress-tv-embed wp-block-embed-wordpress-tv-embed wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
 https://wordpress.tv/2026/10/19/mesa-redonda-comunidades/
 </div></figure>
-<!-- /wp:embed -->
+<!-- /wp:embed --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group -->
 
-<!-- wp:group {"className":"wcgal-reels","layout":{"type":"default"}} -->
-<div class="wp-block-group wcgal-reels"><!-- wp:paragraph {"className":"wcgal-reels-label"} -->
-<p class="wcgal-reels-label">Reels da charla</p>
-<!-- /wp:paragraph -->
+<!-- wp:group {"align":"full","className":"wcgal-reels","layout":{"type":"default"}} -->
+<div class="wp-block-group alignfull wcgal-reels"><!-- wp:heading {"className":"wcgal-reels-title"} -->
+<h2 class="wp-block-heading wcgal-reels-title">Reels da WordCamp Galicia</h2>
+<!-- /wp:heading -->
 
 <!-- wp:group {"className":"wcgal-reels-list","layout":{"type":"default"}} -->
-<div class="wp-block-group wcgal-reels-list"></div>
-<!-- /wp:group --></div>
-<!-- /wp:group --></div>
-<!-- /wp:group --></div>
-<!-- /wp:group --></div>
+<div class="wp-block-group wcgal-reels-list"><!-- wp:video {"id":10262} -->
+<figure class="wp-block-video"><video controls poster="https://galicia.wordcamp.org/2026/files/2026/12/wcgal26-reel-comezar-wp.jpg" preload="none" src="https://galicia.wordcamp.org/2026/files/2026/12/wcgal26-reel-comezar-wp.mp4" playsinline></video><figcaption class="wp-element-caption"><strong>Cando fixeches a última copia de seguridade?</strong>Lorenzo Otero<br><a href="?charla=comezar-wp#comezar-wp">Ver a charla</a></figcaption></figure>
+<!-- /wp:video -->
+
+<!-- wp:video {"id":10260} -->
+<figure class="wp-block-video"><video controls poster="https://galicia.wordcamp.org/2026/files/2026/12/wcgal26-reel-open-source.jpg" preload="none" src="https://galicia.wordcamp.org/2026/files/2026/12/wcgal26-reel-open-source.mp4" playsinline></video><figcaption class="wp-element-caption"><strong>O código aberto, contado coma un conto</strong>Andrea Magán Rey<br><a href="?charla=open-source#open-source">Ver a charla</a></figcaption></figure>
+<!-- /wp:video -->
+
+<!-- wp:video {"id":10261} -->
+<figure class="wp-block-video"><video controls poster="https://galicia.wordcamp.org/2026/files/2026/12/wcgal26-reel-checkout.jpg" preload="none" src="https://galicia.wordcamp.org/2026/files/2026/12/wcgal26-reel-checkout.mp4" playsinline></video><figcaption class="wp-element-caption"><strong>Mellora o paso do envío no teu checkout</strong>Diego Nieto<br><a href="?charla=checkout#checkout">Ver a charla</a></figcaption></figure>
+<!-- /wp:video -->
+
+<!-- wp:video {"id":10259} -->
+<figure class="wp-block-video"><video controls poster="https://galicia.wordcamp.org/2026/files/2026/12/wcgal26-reel-wordpress-com.jpg" preload="none" src="https://galicia.wordcamp.org/2026/files/2026/12/wcgal26-reel-wordpress-com.mp4" playsinline></video><figcaption class="wp-element-caption"><strong>WordPress.com responde ás nosas preguntas</strong>Francisco, de WordPress.com<br>Patrocinador Ouro</figcaption></figure>
+<!-- /wp:video --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group -->

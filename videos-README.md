@@ -22,7 +22,7 @@ Home_ES), con las plantillas `page-gl` y `page-es`.
 
 A la derecha hay una lista de miniaturas con scroll propio (`wcgal-videos-nav`); en tableta y
 móvil pasa a ser una fila horizontal encima del vídeo. Al pulsar una miniatura se ve esa charla
-en grande con sus reels. Sin elegir ninguna, se ve la primera. En el editor se ven todas seguidas.
+en grande. Sin elegir ninguna, se ve la primera. En el editor se ven todas seguidas.
 
 - La miniatura de cada charla lleva el ancla corta (`rss`) y enlaza a `?charla=rss#rss`. La
   tarjeta de la charla lleva el ancla `charla-rss`.
@@ -39,31 +39,31 @@ tarjeta en `wcgal-videos-main` y su línea en el CSS
 se ve ninguna charla.
 
 Cada charla es un grupo `wcgal-video` con: fecha, hora, sala e idioma; el título enlazado a
-su sesión del programa; los ponentes; el vídeo de WordPress.tv, y un bloque de reels vacío.
-Ese bloque no se ve en la web hasta que tenga al menos un reel.
+su sesión del programa; los ponentes, y el vídeo de WordPress.tv.
 
-## Añadir reels a una charla
+## Añadir reels al carrusel
 
-1. En la Vista de lista, despliega `wcgal-videos-main` → la charla → «Reels de la charla» y
-   selecciona el grupo interior `wcgal-reels-list`.
-2. Añade dentro un bloque **Insertar** (Embed) con la URL del reel: VideoPress
-   (`https://videopress.com/v/…`), WordPress.tv o YouTube Shorts. También sirve un bloque
-   **Vídeo** con un archivo subido a la mediateca.
-3. Opcional: escribe el pie del bloque; lo que pongas en **negrita** sale como título del reel.
+Debajo de los vídeos hay una franja a ancho completo (`wcgal-reels`) con los reels de toda la
+WordCamp. Mientras esté vacía no se ve en la web.
 
-Hasta 4 reels caben en una fila en escritorio (3 en tableta y 2 en móvil). A partir de ahí,
-el siguiente asoma por el borde y la fila se desplaza en horizontal.
+1. Sube el vídeo vertical (9:16, unos 640 px de ancho, 5 MB como mucho) y su imagen de portada a la mediateca.
+2. En la Vista de lista, abre `wcgal-reels` → `wcgal-reels-list` y añade dentro un bloque **Vídeo**.
+3. En los ajustes del bloque pon la portada, **Precarga: Ninguna** y «Reproducir en línea». Así
+   el vídeo no se descarga hasta que alguien lo reproduce.
+4. Escribe el pie: título en **negrita**, ponente y, si es de una charla, el enlace
+   `?charla=ancla#ancla`, que la abre arriba en grande.
 
-Los reels se muestran en vertical 9:16. Si son 3:4, añade la clase `wcgal-reels--3x4` al
-grupo `wcgal-reels-list` (Avanzado → Clases CSS adicionales).
+También sirve un bloque **Insertar** con una URL de VideoPress, WordPress.tv o YouTube Shorts.
+LinkedIn no vale: hay que subir el archivo.
 
-Marcado de un reel de VideoPress, para pegarlo en el Editor de código dentro de
-`<div class="wp-block-group wcgal-reels-list">…</div>`:
+En escritorio caben 4 reels. Desde el quinto, el siguiente asoma por el borde y la fila se
+desplaza en horizontal; en tableta y móvil se desplaza antes. El CSS no puede parar un reel al
+reproducir otro.
+
+Marcado de un reel, para el Editor de código:
 
 ```html
-<!-- wp:embed {"url":"https://videopress.com/v/XXXXXXXX","type":"video","providerNameSlug":"videopress","responsive":true,"className":"wp-embed-aspect-9-16 wp-has-aspect-ratio"} -->
-<figure class="wp-block-embed is-type-video is-provider-videopress wp-block-embed-videopress wp-embed-aspect-9-16 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
-https://videopress.com/v/XXXXXXXX
-</div><figcaption class="wp-element-caption"><strong>Título del reel</strong> Ponente</figcaption></figure>
-<!-- /wp:embed -->
+<!-- wp:video {"id":ID} -->
+<figure class="wp-block-video"><video controls poster="URL-PORTADA" preload="none" src="URL-VIDEO" playsinline></video><figcaption class="wp-element-caption"><strong>Título del reel</strong>Ponente<br><a href="?charla=rss#rss">Ver la charla</a></figcaption></figure>
+<!-- /wp:video -->
 ```
