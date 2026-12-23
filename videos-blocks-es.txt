@@ -1,6 +1,6 @@
 <!-- wp:group {"align":"wide","className":"wcgal-videos","layout":{"type":"default"}} -->
 <div class="wp-block-group alignwide wcgal-videos"><!-- wp:paragraph {"className":"wcgal-videos-intro"} -->
-<p class="wcgal-videos-intro">Todas las charlas de la WordCamp Galicia 2026 grabadas por WordPress.tv, en el orden del programa. Elige una en la lista para verla en grande.</p>
+<p class="wcgal-videos-intro">Todas las charlas de la WordCamp Galicia 2026 grabadas para WordPress.tv, en el orden del programa. Elige una en la lista para verla en grande.</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:group {"className":"wcgal-videos-stage","layout":{"type":"default"}} -->
@@ -102,8 +102,8 @@
 <p class="wcgal-video-speakers">Con Carla Pumutxa, Carlos Longarela y Mónica Saavedra</p>
 <!-- /wp:paragraph -->
 
-<!-- wp:embed {"url":"https://wordpress.tv/2026/10/19/apertura-wordcamp-galicia-2026/","type":"video","providerNameSlug":"wordpress-tv-embed","responsive":true,"className":"wp-embed-aspect-16-9 wp-has-aspect-ratio"} -->
-<figure class="wp-block-embed is-type-video is-provider-wordpress-tv-embed wp-block-embed-wordpress-tv-embed wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
+<!-- wp:embed {"url":"https://wordpress.tv/2026/10/19/apertura-wordcamp-galicia-2026/","type":"video","providerNameSlug":"wordpress-tv","responsive":true,"className":"wp-embed-aspect-16-9 wp-has-aspect-ratio"} -->
+<figure class="wp-block-embed is-type-video is-provider-wordpress-tv wp-block-embed-wordpress-tv wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
 https://wordpress.tv/2026/10/19/apertura-wordcamp-galicia-2026/
 </div></figure>
 <!-- /wp:embed --></div>
@@ -122,8 +122,8 @@ https://wordpress.tv/2026/10/19/apertura-wordcamp-galicia-2026/
 <p class="wcgal-video-speakers">Con Ivelina Dimova y Marcel Schmitz</p>
 <!-- /wp:paragraph -->
 
-<!-- wp:embed {"url":"https://wordpress.tv/2026/10/19/the-browser-is-the-agent-running-local-autonomous-ai-in-wordpress/","type":"video","providerNameSlug":"wordpress-tv-embed","responsive":true,"className":"wp-embed-aspect-16-9 wp-has-aspect-ratio"} -->
-<figure class="wp-block-embed is-type-video is-provider-wordpress-tv-embed wp-block-embed-wordpress-tv-embed wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
+<!-- wp:embed {"url":"https://wordpress.tv/2026/10/19/the-browser-is-the-agent-running-local-autonomous-ai-in-wordpress/","type":"video","providerNameSlug":"wordpress-tv","responsive":true,"className":"wp-embed-aspect-16-9 wp-has-aspect-ratio"} -->
+<figure class="wp-block-embed is-type-video is-provider-wordpress-tv wp-block-embed-wordpress-tv wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
 https://wordpress.tv/2026/10/19/the-browser-is-the-agent-running-local-autonomous-ai-in-wordpress/
 </div></figure>
 <!-- /wp:embed --></div>
@@ -142,8 +142,8 @@ https://wordpress.tv/2026/10/19/the-browser-is-the-agent-running-local-autonomou
 <p class="wcgal-video-speakers">Con Ana Cirujano</p>
 <!-- /wp:paragraph -->
 
-<!-- wp:embed {"url":"https://wordpress.tv/2026/10/19/disenar-mejor-en-wordpress-con-ayuda-de-ia/","type":"video","providerNameSlug":"wordpress-tv-embed","responsive":true,"className":"wp-embed-aspect-16-9 wp-has-aspect-ratio"} -->
-<figure class="wp-block-embed is-type-video is-provider-wordpress-tv-embed wp-block-embed-wordpress-tv-embed wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
+<!-- wp:embed {"url":"https://wordpress.tv/2026/10/19/disenar-mejor-en-wordpress-con-ayuda-de-ia/","type":"video","providerNameSlug":"wordpress-tv","responsive":true,"className":"wp-embed-aspect-16-9 wp-has-aspect-ratio"} -->
+<figure class="wp-block-embed is-type-video is-provider-wordpress-tv wp-block-embed-wordpress-tv wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
 https://wordpress.tv/2026/10/19/disenar-mejor-en-wordpress-con-ayuda-de-ia/
 </div></figure>
 <!-- /wp:embed --></div>
@@ -162,8 +162,8 @@ https://wordpress.tv/2026/10/19/disenar-mejor-en-wordpress-con-ayuda-de-ia/
 <p class="wcgal-video-speakers">Con Rafael Verde Penas</p>
 <!-- /wp:paragraph -->
 
-<!-- wp:embed {"url":"https://wordpress.tv/2026/10/19/houston-temos-un-pedido-a-odisea-de-internacionalizar-o-teu-woocommerce/","type":"video","providerNameSlug":"wordpress-tv-embed","responsive":true,"className":"wp-embed-aspect-16-9 wp-has-aspect-ratio"} -->
-<figure class="wp-block-embed is-type-video is-provider-wordpress-tv-embed wp-block-embed-wordpress-tv-embed wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
+<!-- wp:embed {"url":"https://wordpress.tv/2026/10/19/houston-temos-un-pedido-a-odisea-de-internacionalizar-o-teu-woocommerce/","type":"video","providerNameSlug":"wordpress-tv","responsive":true,"className":"wp-embed-aspect-16-9 wp-has-aspect-ratio"} -->
+<figure class="wp-block-embed is-type-video is-provider-wordpress-tv wp-block-embed-wordpress-tv wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
 https://wordpress.tv/2026/10/19/houston-temos-un-pedido-a-odisea-de-internacionalizar-o-teu-woocommerce/
 </div></figure>
 <!-- /wp:embed --></div>
@@ -182,8 +182,8 @@ https://wordpress.tv/2026/10/19/houston-temos-un-pedido-a-odisea-de-internaciona
 <p class="wcgal-video-speakers">Con Lorenzo Otero</p>
 <!-- /wp:paragraph -->
 
-<!-- wp:embed {"url":"https://wordpress.tv/2026/10/19/que-deberia-conecer-para-comezar-en-wp/","type":"video","providerNameSlug":"wordpress-tv-embed","responsive":true,"className":"wp-embed-aspect-16-9 wp-has-aspect-ratio"} -->
-<figure class="wp-block-embed is-type-video is-provider-wordpress-tv-embed wp-block-embed-wordpress-tv-embed wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
+<!-- wp:embed {"url":"https://wordpress.tv/2026/10/19/que-deberia-conecer-para-comezar-en-wp/","type":"video","providerNameSlug":"wordpress-tv","responsive":true,"className":"wp-embed-aspect-16-9 wp-has-aspect-ratio"} -->
+<figure class="wp-block-embed is-type-video is-provider-wordpress-tv wp-block-embed-wordpress-tv wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
 https://wordpress.tv/2026/10/19/que-deberia-conecer-para-comezar-en-wp/
 </div></figure>
 <!-- /wp:embed --></div>
@@ -202,8 +202,8 @@ https://wordpress.tv/2026/10/19/que-deberia-conecer-para-comezar-en-wp/
 <p class="wcgal-video-speakers">Con Yolanda Iglesias Monteagudo</p>
 <!-- /wp:paragraph -->
 
-<!-- wp:embed {"url":"https://wordpress.tv/2026/10/19/expectativas-vs-realidad-como-con-shein-pero-ahora-hablando-de-tu-proyecto/","type":"video","providerNameSlug":"wordpress-tv-embed","responsive":true,"className":"wp-embed-aspect-16-9 wp-has-aspect-ratio"} -->
-<figure class="wp-block-embed is-type-video is-provider-wordpress-tv-embed wp-block-embed-wordpress-tv-embed wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
+<!-- wp:embed {"url":"https://wordpress.tv/2026/10/19/expectativas-vs-realidad-como-con-shein-pero-ahora-hablando-de-tu-proyecto/","type":"video","providerNameSlug":"wordpress-tv","responsive":true,"className":"wp-embed-aspect-16-9 wp-has-aspect-ratio"} -->
+<figure class="wp-block-embed is-type-video is-provider-wordpress-tv wp-block-embed-wordpress-tv wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
 https://wordpress.tv/2026/10/19/expectativas-vs-realidad-como-con-shein-pero-ahora-hablando-de-tu-proyecto/
 </div></figure>
 <!-- /wp:embed --></div>
@@ -222,8 +222,8 @@ https://wordpress.tv/2026/10/19/expectativas-vs-realidad-como-con-shein-pero-aho
 <p class="wcgal-video-speakers">Con Pilar Mera Rico</p>
 <!-- /wp:paragraph -->
 
-<!-- wp:embed {"url":"https://wordpress.tv/2026/10/19/o-rss-esta-de-volta-ponte-ao-dia-cos-feeds-de-wordpress/","type":"video","providerNameSlug":"wordpress-tv-embed","responsive":true,"className":"wp-embed-aspect-16-9 wp-has-aspect-ratio"} -->
-<figure class="wp-block-embed is-type-video is-provider-wordpress-tv-embed wp-block-embed-wordpress-tv-embed wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
+<!-- wp:embed {"url":"https://wordpress.tv/2026/10/19/o-rss-esta-de-volta-ponte-ao-dia-cos-feeds-de-wordpress/","type":"video","providerNameSlug":"wordpress-tv","responsive":true,"className":"wp-embed-aspect-16-9 wp-has-aspect-ratio"} -->
+<figure class="wp-block-embed is-type-video is-provider-wordpress-tv wp-block-embed-wordpress-tv wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
 https://wordpress.tv/2026/10/19/o-rss-esta-de-volta-ponte-ao-dia-cos-feeds-de-wordpress/
 </div></figure>
 <!-- /wp:embed --></div>
@@ -242,8 +242,8 @@ https://wordpress.tv/2026/10/19/o-rss-esta-de-volta-ponte-ao-dia-cos-feeds-de-wo
 <p class="wcgal-video-speakers">Con Diego Nieto</p>
 <!-- /wp:paragraph -->
 
-<!-- wp:embed {"url":"https://wordpress.tv/2026/10/19/optimizar-el-checkout-de-woocommerce-segun-el-tipo-de-negocio/","type":"video","providerNameSlug":"wordpress-tv-embed","responsive":true,"className":"wp-embed-aspect-16-9 wp-has-aspect-ratio"} -->
-<figure class="wp-block-embed is-type-video is-provider-wordpress-tv-embed wp-block-embed-wordpress-tv-embed wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
+<!-- wp:embed {"url":"https://wordpress.tv/2026/10/19/optimizar-el-checkout-de-woocommerce-segun-el-tipo-de-negocio/","type":"video","providerNameSlug":"wordpress-tv","responsive":true,"className":"wp-embed-aspect-16-9 wp-has-aspect-ratio"} -->
+<figure class="wp-block-embed is-type-video is-provider-wordpress-tv wp-block-embed-wordpress-tv wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
 https://wordpress.tv/2026/10/19/optimizar-el-checkout-de-woocommerce-segun-el-tipo-de-negocio/
 </div></figure>
 <!-- /wp:embed --></div>
@@ -262,8 +262,8 @@ https://wordpress.tv/2026/10/19/optimizar-el-checkout-de-woocommerce-segun-el-ti
 <p class="wcgal-video-speakers">Con Francisco Javier Giménez Conejero</p>
 <!-- /wp:paragraph -->
 
-<!-- wp:embed {"url":"https://wordpress.tv/2026/10/19/wordpress-para-todos-demostrando-la-importancia-de-la-accesibilidad-web/","type":"video","providerNameSlug":"wordpress-tv-embed","responsive":true,"className":"wp-embed-aspect-16-9 wp-has-aspect-ratio"} -->
-<figure class="wp-block-embed is-type-video is-provider-wordpress-tv-embed wp-block-embed-wordpress-tv-embed wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
+<!-- wp:embed {"url":"https://wordpress.tv/2026/10/19/wordpress-para-todos-demostrando-la-importancia-de-la-accesibilidad-web/","type":"video","providerNameSlug":"wordpress-tv","responsive":true,"className":"wp-embed-aspect-16-9 wp-has-aspect-ratio"} -->
+<figure class="wp-block-embed is-type-video is-provider-wordpress-tv wp-block-embed-wordpress-tv wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
 https://wordpress.tv/2026/10/19/wordpress-para-todos-demostrando-la-importancia-de-la-accesibilidad-web/
 </div></figure>
 <!-- /wp:embed --></div>
@@ -282,8 +282,8 @@ https://wordpress.tv/2026/10/19/wordpress-para-todos-demostrando-la-importancia-
 <p class="wcgal-video-speakers">Con Andrea Magán Rey</p>
 <!-- /wp:paragraph -->
 
-<!-- wp:embed {"url":"https://wordpress.tv/2026/10/19/erase-unha-vez-un-proxecto-open-source/","type":"video","providerNameSlug":"wordpress-tv-embed","responsive":true,"className":"wp-embed-aspect-16-9 wp-has-aspect-ratio"} -->
-<figure class="wp-block-embed is-type-video is-provider-wordpress-tv-embed wp-block-embed-wordpress-tv-embed wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
+<!-- wp:embed {"url":"https://wordpress.tv/2026/10/19/erase-unha-vez-un-proxecto-open-source/","type":"video","providerNameSlug":"wordpress-tv","responsive":true,"className":"wp-embed-aspect-16-9 wp-has-aspect-ratio"} -->
+<figure class="wp-block-embed is-type-video is-provider-wordpress-tv wp-block-embed-wordpress-tv wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
 https://wordpress.tv/2026/10/19/erase-unha-vez-un-proxecto-open-source/
 </div></figure>
 <!-- /wp:embed --></div>
@@ -302,8 +302,8 @@ https://wordpress.tv/2026/10/19/erase-unha-vez-un-proxecto-open-source/
 <p class="wcgal-video-speakers">Con Ryan López</p>
 <!-- /wp:paragraph -->
 
-<!-- wp:embed {"url":"https://wordpress.tv/2026/10/19/tu-web-es-multilingue-pero-google-no-lo-entiende-las-claves-de-hreflang-en-wordpress/","type":"video","providerNameSlug":"wordpress-tv-embed","responsive":true,"className":"wp-embed-aspect-16-9 wp-has-aspect-ratio"} -->
-<figure class="wp-block-embed is-type-video is-provider-wordpress-tv-embed wp-block-embed-wordpress-tv-embed wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
+<!-- wp:embed {"url":"https://wordpress.tv/2026/10/19/tu-web-es-multilingue-pero-google-no-lo-entiende-las-claves-de-hreflang-en-wordpress/","type":"video","providerNameSlug":"wordpress-tv","responsive":true,"className":"wp-embed-aspect-16-9 wp-has-aspect-ratio"} -->
+<figure class="wp-block-embed is-type-video is-provider-wordpress-tv wp-block-embed-wordpress-tv wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
 https://wordpress.tv/2026/10/19/tu-web-es-multilingue-pero-google-no-lo-entiende-las-claves-de-hreflang-en-wordpress/
 </div></figure>
 <!-- /wp:embed --></div>
@@ -322,8 +322,8 @@ https://wordpress.tv/2026/10/19/tu-web-es-multilingue-pero-google-no-lo-entiende
 <p class="wcgal-video-speakers">Con Fernando Puente, Ana Rute Mendes, Nora Ferreirós y José Freitas</p>
 <!-- /wp:paragraph -->
 
-<!-- wp:embed {"url":"https://wordpress.tv/2026/10/19/el-futuro-de-los-profesionales-con-la-ia/","type":"video","providerNameSlug":"wordpress-tv-embed","responsive":true,"className":"wp-embed-aspect-16-9 wp-has-aspect-ratio"} -->
-<figure class="wp-block-embed is-type-video is-provider-wordpress-tv-embed wp-block-embed-wordpress-tv-embed wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
+<!-- wp:embed {"url":"https://wordpress.tv/2026/10/19/el-futuro-de-los-profesionales-con-la-ia/","type":"video","providerNameSlug":"wordpress-tv","responsive":true,"className":"wp-embed-aspect-16-9 wp-has-aspect-ratio"} -->
+<figure class="wp-block-embed is-type-video is-provider-wordpress-tv wp-block-embed-wordpress-tv wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
 https://wordpress.tv/2026/10/19/el-futuro-de-los-profesionales-con-la-ia/
 </div></figure>
 <!-- /wp:embed --></div>
@@ -342,8 +342,8 @@ https://wordpress.tv/2026/10/19/el-futuro-de-los-profesionales-con-la-ia/
 <p class="wcgal-video-speakers">Con Uros Tasic</p>
 <!-- /wp:paragraph -->
 
-<!-- wp:embed {"url":"https://wordpress.tv/2026/10/19/coding-the-future-a-developers-guide-to-registering-wordpress-abilities/","type":"video","providerNameSlug":"wordpress-tv-embed","responsive":true,"className":"wp-embed-aspect-16-9 wp-has-aspect-ratio"} -->
-<figure class="wp-block-embed is-type-video is-provider-wordpress-tv-embed wp-block-embed-wordpress-tv-embed wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
+<!-- wp:embed {"url":"https://wordpress.tv/2026/10/19/coding-the-future-a-developers-guide-to-registering-wordpress-abilities/","type":"video","providerNameSlug":"wordpress-tv","responsive":true,"className":"wp-embed-aspect-16-9 wp-has-aspect-ratio"} -->
+<figure class="wp-block-embed is-type-video is-provider-wordpress-tv wp-block-embed-wordpress-tv wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
 https://wordpress.tv/2026/10/19/coding-the-future-a-developers-guide-to-registering-wordpress-abilities/
 </div></figure>
 <!-- /wp:embed --></div>
@@ -362,8 +362,8 @@ https://wordpress.tv/2026/10/19/coding-the-future-a-developers-guide-to-register
 <p class="wcgal-video-speakers">Con Víctor Salgado</p>
 <!-- /wp:paragraph -->
 
-<!-- wp:embed {"url":"https://wordpress.tv/2026/10/19/los-10-errores-legales-mas-comunes-en-las-webs-hechas-con-wordpress/","type":"video","providerNameSlug":"wordpress-tv-embed","responsive":true,"className":"wp-embed-aspect-16-9 wp-has-aspect-ratio"} -->
-<figure class="wp-block-embed is-type-video is-provider-wordpress-tv-embed wp-block-embed-wordpress-tv-embed wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
+<!-- wp:embed {"url":"https://wordpress.tv/2026/10/19/los-10-errores-legales-mas-comunes-en-las-webs-hechas-con-wordpress/","type":"video","providerNameSlug":"wordpress-tv","responsive":true,"className":"wp-embed-aspect-16-9 wp-has-aspect-ratio"} -->
+<figure class="wp-block-embed is-type-video is-provider-wordpress-tv wp-block-embed-wordpress-tv wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
 https://wordpress.tv/2026/10/19/los-10-errores-legales-mas-comunes-en-las-webs-hechas-con-wordpress/
 </div></figure>
 <!-- /wp:embed --></div>
@@ -382,8 +382,8 @@ https://wordpress.tv/2026/10/19/los-10-errores-legales-mas-comunes-en-las-webs-h
 <p class="wcgal-video-speakers">Con Pablo Moratinos</p>
 <!-- /wp:paragraph -->
 
-<!-- wp:embed {"url":"https://wordpress.tv/2026/10/19/despliegues-agiles-de-wordpress-con-ia/","type":"video","providerNameSlug":"wordpress-tv-embed","responsive":true,"className":"wp-embed-aspect-16-9 wp-has-aspect-ratio"} -->
-<figure class="wp-block-embed is-type-video is-provider-wordpress-tv-embed wp-block-embed-wordpress-tv-embed wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
+<!-- wp:embed {"url":"https://wordpress.tv/2026/10/19/despliegues-agiles-de-wordpress-con-ia/","type":"video","providerNameSlug":"wordpress-tv","responsive":true,"className":"wp-embed-aspect-16-9 wp-has-aspect-ratio"} -->
+<figure class="wp-block-embed is-type-video is-provider-wordpress-tv wp-block-embed-wordpress-tv wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
 https://wordpress.tv/2026/10/19/despliegues-agiles-de-wordpress-con-ia/
 </div></figure>
 <!-- /wp:embed --></div>
@@ -402,8 +402,8 @@ https://wordpress.tv/2026/10/19/despliegues-agiles-de-wordpress-con-ia/
 <p class="wcgal-video-speakers">Con Imran Sayed</p>
 <!-- /wp:paragraph -->
 
-<!-- wp:embed {"url":"https://wordpress.tv/2026/10/19/el-futuro-de-la-ia-en-wordpress-orquestando-la-interactivity-api-block-bindings-y-llms/","type":"video","providerNameSlug":"wordpress-tv-embed","responsive":true,"className":"wp-embed-aspect-16-9 wp-has-aspect-ratio"} -->
-<figure class="wp-block-embed is-type-video is-provider-wordpress-tv-embed wp-block-embed-wordpress-tv-embed wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
+<!-- wp:embed {"url":"https://wordpress.tv/2026/10/19/el-futuro-de-la-ia-en-wordpress-orquestando-la-interactivity-api-block-bindings-y-llms/","type":"video","providerNameSlug":"wordpress-tv","responsive":true,"className":"wp-embed-aspect-16-9 wp-has-aspect-ratio"} -->
+<figure class="wp-block-embed is-type-video is-provider-wordpress-tv wp-block-embed-wordpress-tv wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
 https://wordpress.tv/2026/10/19/el-futuro-de-la-ia-en-wordpress-orquestando-la-interactivity-api-block-bindings-y-llms/
 </div></figure>
 <!-- /wp:embed --></div>
@@ -422,8 +422,8 @@ https://wordpress.tv/2026/10/19/el-futuro-de-la-ia-en-wordpress-orquestando-la-i
 <p class="wcgal-video-speakers">Con Lidia Marbán y Seu Bermúdez</p>
 <!-- /wp:paragraph -->
 
-<!-- wp:embed {"url":"https://wordpress.tv/2026/10/19/fomo-jomo-se-nos-esta-yendo-la-olla/","type":"video","providerNameSlug":"wordpress-tv-embed","responsive":true,"className":"wp-embed-aspect-16-9 wp-has-aspect-ratio"} -->
-<figure class="wp-block-embed is-type-video is-provider-wordpress-tv-embed wp-block-embed-wordpress-tv-embed wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
+<!-- wp:embed {"url":"https://wordpress.tv/2026/10/19/fomo-jomo-se-nos-esta-yendo-la-olla/","type":"video","providerNameSlug":"wordpress-tv","responsive":true,"className":"wp-embed-aspect-16-9 wp-has-aspect-ratio"} -->
+<figure class="wp-block-embed is-type-video is-provider-wordpress-tv wp-block-embed-wordpress-tv wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
 https://wordpress.tv/2026/10/19/fomo-jomo-se-nos-esta-yendo-la-olla/
 </div></figure>
 <!-- /wp:embed --></div>
@@ -442,8 +442,8 @@ https://wordpress.tv/2026/10/19/fomo-jomo-se-nos-esta-yendo-la-olla/
 <p class="wcgal-video-speakers">Con Carla Pumutxa, Carlos Longarela y Mónica Saavedra</p>
 <!-- /wp:paragraph -->
 
-<!-- wp:embed {"url":"https://wordpress.tv/2026/10/19/cierre-wordcamp-galicia-2026/","type":"video","providerNameSlug":"wordpress-tv-embed","responsive":true,"className":"wp-embed-aspect-16-9 wp-has-aspect-ratio"} -->
-<figure class="wp-block-embed is-type-video is-provider-wordpress-tv-embed wp-block-embed-wordpress-tv-embed wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
+<!-- wp:embed {"url":"https://wordpress.tv/2026/10/19/cierre-wordcamp-galicia-2026/","type":"video","providerNameSlug":"wordpress-tv","responsive":true,"className":"wp-embed-aspect-16-9 wp-has-aspect-ratio"} -->
+<figure class="wp-block-embed is-type-video is-provider-wordpress-tv wp-block-embed-wordpress-tv wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
 https://wordpress.tv/2026/10/19/cierre-wordcamp-galicia-2026/
 </div></figure>
 <!-- /wp:embed --></div>
@@ -462,8 +462,8 @@ https://wordpress.tv/2026/10/19/cierre-wordcamp-galicia-2026/
 <p class="wcgal-video-speakers">Con Andrea Magán Rey, Carolina González, Iago Rivas, Ignacio Espósito, Jesús Ángel Pérez-Roc, Naiara Manteiga y Wajari Velásquez</p>
 <!-- /wp:paragraph -->
 
-<!-- wp:embed {"url":"https://wordpress.tv/2026/10/19/mesa-redonda-comunidades/","type":"video","providerNameSlug":"wordpress-tv-embed","responsive":true,"className":"wp-embed-aspect-16-9 wp-has-aspect-ratio"} -->
-<figure class="wp-block-embed is-type-video is-provider-wordpress-tv-embed wp-block-embed-wordpress-tv-embed wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
+<!-- wp:embed {"url":"https://wordpress.tv/2026/10/19/mesa-redonda-comunidades/","type":"video","providerNameSlug":"wordpress-tv","responsive":true,"className":"wp-embed-aspect-16-9 wp-has-aspect-ratio"} -->
+<figure class="wp-block-embed is-type-video is-provider-wordpress-tv wp-block-embed-wordpress-tv wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
 https://wordpress.tv/2026/10/19/mesa-redonda-comunidades/
 </div></figure>
 <!-- /wp:embed --></div>
@@ -478,19 +478,19 @@ https://wordpress.tv/2026/10/19/mesa-redonda-comunidades/
 <!-- /wp:heading -->
 
 <!-- wp:group {"className":"wcgal-reels-list","layout":{"type":"default"}} -->
-<div class="wp-block-group wcgal-reels-list"><!-- wp:video {"id":10262} -->
+<div class="wp-block-group wcgal-reels-list"><!-- wp:video {"id":10262,"poster":"https://galicia.wordcamp.org/2026/files/2026/12/wcgal26-reel-comezar-wp.jpg","preload":"none"} -->
 <figure class="wp-block-video"><video controls poster="https://galicia.wordcamp.org/2026/files/2026/12/wcgal26-reel-comezar-wp.jpg" preload="none" src="https://galicia.wordcamp.org/2026/files/2026/12/wcgal26-reel-comezar-wp.mp4" playsinline></video><figcaption class="wp-element-caption"><strong>¿Cuándo hiciste la última copia de seguridad?</strong>Lorenzo Otero<br><a href="?charla=comezar-wp#comezar-wp">Ver la charla</a></figcaption></figure>
 <!-- /wp:video -->
 
-<!-- wp:video {"id":10260} -->
+<!-- wp:video {"id":10260,"poster":"https://galicia.wordcamp.org/2026/files/2026/12/wcgal26-reel-open-source.jpg","preload":"none"} -->
 <figure class="wp-block-video"><video controls poster="https://galicia.wordcamp.org/2026/files/2026/12/wcgal26-reel-open-source.jpg" preload="none" src="https://galicia.wordcamp.org/2026/files/2026/12/wcgal26-reel-open-source.mp4" playsinline></video><figcaption class="wp-element-caption"><strong>El código abierto, contado como un cuento</strong>Andrea Magán Rey<br><a href="?charla=open-source#open-source">Ver la charla</a></figcaption></figure>
 <!-- /wp:video -->
 
-<!-- wp:video {"id":10261} -->
+<!-- wp:video {"id":10261,"poster":"https://galicia.wordcamp.org/2026/files/2026/12/wcgal26-reel-checkout.jpg","preload":"none"} -->
 <figure class="wp-block-video"><video controls poster="https://galicia.wordcamp.org/2026/files/2026/12/wcgal26-reel-checkout.jpg" preload="none" src="https://galicia.wordcamp.org/2026/files/2026/12/wcgal26-reel-checkout.mp4" playsinline></video><figcaption class="wp-element-caption"><strong>Mejora el paso del envío en tu checkout</strong>Diego Nieto<br><a href="?charla=checkout#checkout">Ver la charla</a></figcaption></figure>
 <!-- /wp:video -->
 
-<!-- wp:video {"id":10259} -->
+<!-- wp:video {"id":10259,"poster":"https://galicia.wordcamp.org/2026/files/2026/12/wcgal26-reel-wordpress-com.jpg","preload":"none"} -->
 <figure class="wp-block-video"><video controls poster="https://galicia.wordcamp.org/2026/files/2026/12/wcgal26-reel-wordpress-com.jpg" preload="none" src="https://galicia.wordcamp.org/2026/files/2026/12/wcgal26-reel-wordpress-com.mp4" playsinline></video><figcaption class="wp-element-caption"><strong>WordPress.com responde a nuestras preguntas</strong>Francisco, de WordPress.com<br>Patrocinador Oro</figcaption></figure>
 <!-- /wp:video --></div>
 <!-- /wp:group --></div>

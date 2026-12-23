@@ -12,8 +12,11 @@ Toda la funcionalidad son bloques nativos más el CSS de `public-css-gal-2026.cs
 3. El CSS llega con Remote CSS al publicar los cambios de este repositorio. Si tras el push
    no se actualiza, pulsa **Apariencia → CSS remoto → Actualizar**.
 
-Borradores ya creados: «Vídeos» en gallego (ID 10197) y en castellano (ID 10202, hija de
+Páginas ya publicadas: «Vídeos» en gallego (ID 10197) y en castellano (ID 10202, hija de
 Home_ES), con las plantillas `page-gl` y `page-es`.
+
+> **Antes de pegar los `.txt`,** comprueba si alguien ha editado la página en la web: pegarlos
+> sustituye todo el contenido.
 
 > **Ojo con el CSS:** el saneador de Remote CSS de WordCamp elimina las variables CSS propias
 > (`--loquesea`), `scroll-snap-type` y `scrollbar-*`. Usa valores fijos.
@@ -30,8 +33,7 @@ en grande. Sin elegir ninguna, se ve la primera. En el editor se ven todas segui
   la página se recargue al cambiar de charla. Sin esa recarga, el vídeo anterior seguiría sonando
   oculto, porque el CSS no puede pausarlo.
 - Para enlazar una charla concreta: `…/videos/?charla=rss#rss`.
-- En los borradores los enlaces no se pueden probar: su dirección de vista previa no es la
-  definitiva. Para probar una charla, añade `#rss` al final de la dirección de la vista previa y recarga.
+- En una vista previa los enlaces no se pueden probar: su dirección no es la definitiva. Para probar una charla, añade `#rss` al final de la dirección de la vista previa y recarga.
 
 Para añadir una charla nueva hacen falta tres cosas: su miniatura en `wcgal-videos-nav-list`, su
 tarjeta en `wcgal-videos-main` y su línea en el CSS
@@ -63,7 +65,7 @@ reproducir otro.
 Marcado de un reel, para el Editor de código:
 
 ```html
-<!-- wp:video {"id":ID} -->
+<!-- wp:video {"id":ID,"poster":"URL-PORTADA","preload":"none"} -->
 <figure class="wp-block-video"><video controls poster="URL-PORTADA" preload="none" src="URL-VIDEO" playsinline></video><figcaption class="wp-element-caption"><strong>Título del reel</strong>Ponente<br><a href="?charla=rss#rss">Ver la charla</a></figcaption></figure>
 <!-- /wp:video -->
 ```
